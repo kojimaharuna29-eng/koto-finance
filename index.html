@@ -1,0 +1,709 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b0c0e"><meta name="apple-mobile-web-app-capable" content="yes"><title>KOTO Finance</title><style>:root{color-scheme:dark;--bg:#0b0c0e;--card:#161719;--gold:#d6b67a;--muted:#9c9b96;--line:#ffffff13;--green:#79c6a0;--red:#e09389}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 90% 0%,#252015 0,transparent 45%),var(--bg);color:#f3efe7;font:14px -apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif;min-height:100vh}main{max-width:1000px;margin:auto;padding:24px 20px 116px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}header{margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.seal{width:40px;height:40px;border:1px solid #9f8050;border-radius:12px;display:grid;place-items:center;color:var(--gold);font:22px Georgia;background:linear-gradient(145deg,#30271a,#101113)}h1{font:500 27px Georgia,serif;letter-spacing:1px;margin:4px 0;color:#e8ca93}h2{font-size:16px;font-weight:650;margin:0 0 14px}h3{font-size:14px;margin:0 0 8px}small,.note,.muted{color:var(--muted);font-size:12px;line-height:1.65}.eyebrow{font-size:9px;letter-spacing:2.8px;color:#bc9d66}.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}.panel{background:linear-gradient(145deg,#191a1d,#131416);border:1px solid var(--line);border-radius:19px;padding:18px;margin:0 0 14px}.section-head{margin:23px 0 12px}.section-head h2{margin:0}.hero{position:relative;overflow:hidden;background:linear-gradient(128deg,#2d251a,#19191b 46%,#121316 83%);border:1px solid #b393574f;box-shadow:0 12px 30px #0005;border-radius:23px;padding:23px 20px 18px;margin-bottom:12px}.hero:before{content:"";pointer-events:none;position:absolute;width:290px;height:290px;right:-145px;top:-175px;border:1px solid #c6a36730;border-radius:50%;box-shadow:0 0 0 23px #c6a3670b,0 0 0 47px #c6a36709,0 0 0 71px #c6a36706}.hero>*{position:relative}.money{font:500 clamp(29px,7.5vw,46px) Georgia,serif;letter-spacing:-.9px;color:#f1d5a1;font-variant-numeric:tabular-nums;margin:12px 0 4px;overflow-wrap:anywhere}.gold{color:var(--gold)}.hero .note{margin:10px 0 0;font-size:10px}.divider{border-top:1px solid var(--line);margin:18px 0 13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{background:#ffffff04;border:1px solid var(--line);border-radius:12px;padding:12px 9px;min-width:0}.metric strong{display:block;font-size:clamp(12px,3.4vw,18px);margin-top:6px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.pos{color:var(--green)}.neg{color:var(--red)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #ffffff14;border-radius:10px;padding:10px 13px;background:#222326;color:inherit;font-weight:600}button.primary{background:linear-gradient(120deg,#e4c68e,#b79256);color:#17120b;border:0}button.danger{color:#f0a29b;background:#39201f}button:disabled{opacity:.4}input,select,textarea{border:1px solid #343539;border-radius:10px;background:#101113;color:inherit;padding:11px;width:100%;min-width:0;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--gold)}input[type=month]{width:auto;max-width:165px}label{display:block;font-size:12px;color:var(--muted);margin-bottom:12px}label input,label select,label textarea{margin-top:6px}.controls{display:flex;gap:8px;align-items:center}.controls select{width:auto}.shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.shortcut{padding:14px 8px;display:flex;flex-direction:column;gap:9px;align-items:center;background:#17181b;color:#e0d9ce;font-size:12px;border-radius:14px}.shortcut .icon{color:var(--gold);width:24px;height:24px}.chart-layout{display:flex;align-items:center;gap:20px}.donut{width:124px;height:124px;flex:0 0 124px;border-radius:50%;display:grid;place-items:center;background:#303035}.donut-center{width:92px;height:92px;border-radius:50%;background:#17181b;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:5px}.donut-center strong{font-size:12px;max-width:84px;overflow-wrap:anywhere}.legend{flex:1;min-width:0}.legend .row{font-size:12px;margin:10px 0;gap:6px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.entry{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.entry:last-child{border:0}.entry>div:first-child{min-width:0;overflow-wrap:anywhere}.entry strong{display:block;font-weight:600}.right{text-align:right;flex-shrink:0;max-width:46%;overflow-wrap:anywhere}.pill{display:inline-block;border:1px solid #c5a46b35;border-radius:6px;padding:2px 7px;color:var(--gold);font-size:10px;margin-top:4px}.filter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}.empty{color:var(--muted);font-size:13px;text-align:center;padding:20px 0;line-height:1.8}.status{white-space:pre-wrap;overflow-wrap:anywhere}nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;align-items:center;z-index:10;background:#111214f5;backdrop-filter:blur(18px);border-top:1px solid #c5a46b30;padding:8px 4px calc(9px + env(safe-area-inset-bottom))}nav button{flex:1;max-width:160px;background:none;border:0;border-radius:8px;color:#92918c;font-size:10px;display:flex;align-items:center;flex-direction:column;gap:5px;padding:7px 0;font-weight:500}nav button.active{color:var(--gold)}nav button.add{color:var(--gold);padding:0}nav button.add span{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#edce95,#ae894e);color:#19150d;box-shadow:0 4px 16px #bd975830}[hidden]{display:none!important}dialog{color:inherit;background:#18191c;border:1px solid #a98c573f;border-radius:20px;width:min(95vw,500px);max-height:90vh;padding:20px}dialog::backdrop{background:#000b}textarea{resize:vertical}#notice{padding:12px 15px;font-size:12px;border-color:#b79a5f50}.page-title{font-size:23px;font-weight:500;letter-spacing:.5px}.link{color:var(--gold);background:transparent;border:0;padding:4px 0;font-size:12px}.wrap{flex-wrap:wrap}.month-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0}.month-head input{font-size:16px;font-weight:600;text-align:center;max-width:180px}.month-head button{padding:9px 13px}.seg{display:flex;border:1px solid var(--line);background:#101113;padding:3px;border-radius:10px;gap:3px}.seg button{flex:1;border:0;background:transparent;color:var(--muted);font-size:12px;padding:8px}.seg button.active{background:#332b1e;color:#eed3a0}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin-top:12px}.weekday{text-align:center;font-size:11px;color:#9c9b96;padding:6px 0}.day{min-height:48px;padding:5px 1px;text-align:center;background:transparent;border:1px solid transparent;border-radius:8px;font-size:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:500}.day.today{border-color:#92774b}.day.selected{background:#382f20;border-color:var(--gold);color:#f4d99f}.day:disabled{opacity:0}.dots{display:flex;gap:3px;align-items:center;height:5px}.dots i{width:4px;height:4px;border-radius:50%;display:block;background:var(--gold)}.dots i.in{background:var(--green)}.dots i.out{background:var(--red)}.dots i.other{background:#84868c}.dayblock{margin:14px 0;border:1px solid var(--line);background:#161719;border-radius:15px;overflow:hidden}.dayhead{display:flex;justify-content:space-between;align-items:center;padding:12px 13px;background:#202124;border-bottom:1px solid var(--line);gap:12px}.dayhead strong{font-size:13px}.daytot{text-align:right;font-size:11px;line-height:1.55}.tx{display:flex;width:100%;align-items:center;gap:10px;text-align:left;background:transparent;border:0;border-radius:0;padding:13px 12px;font-weight:400}.tx+.tx{border-top:1px solid var(--line)}.tx:active{background:#272522}.txicon{flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#26231e;color:var(--gold);display:grid;place-items:center}.txmain{min-width:0;flex:1}.txmain strong{display:block;font-size:14px;font-weight:600;overflow-wrap:anywhere}.txmain small{display:block;overflow-wrap:anywhere;line-height:1.5;margin-top:3px}.txamt{flex:0 0 auto;max-width:43%;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;font-size:13px;font-weight:600}.txamt small{display:block;font-weight:400}.detailgrid{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}.detailgrid div{overflow-wrap:anywhere;white-space:pre-wrap}.detailgrid span{color:var(--muted);font-size:12px}.account-btn{display:flex;align-items:center;gap:10px;text-align:left;width:100%;background:transparent;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:13px 0}.account-btn:last-child{border:0}.account-btn .txmain{flex:1}.account-btn strong{font-weight:600}.summary-line{font-size:12px;line-height:1.8;margin:8px 0}.stickytools{display:flex;gap:8px;margin:8px 0}.stickytools input{flex:1}.stickytools button{white-space:nowrap}.groupcaption{font-size:12px;color:var(--muted);margin:18px 0 7px}.compact{padding:12px}.subheading{font-size:12px;color:var(--muted);margin:5px 0 12px}.topbtn{width:40px;height:40px;display:grid;place-items:center;padding:0}@media(min-width:700px){main{padding:36px 34px 120px}.home-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;align-items:start}.filter{grid-template-columns:repeat(4,minmax(0,1fr))}.donut{width:150px;height:150px;flex-basis:150px}.donut-center{width:113px;height:113px}.hero{padding:28px}.records-grid{display:grid;grid-template-columns:320px minmax(0,1fr);gap:16px;align-items:start}}@media(max-width:360px){main{padding-left:13px;padding-right:13px}.chart-layout{gap:11px}.donut{width:104px;height:104px;flex-basis:104px}.donut-center{width:77px;height:77px}.shortcut{font-size:11px}}/* V1.2.1 — Compact calendar and unified typography */
+:root{--ui-font:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+html{font-family:var(--ui-font);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,button,input,select,textarea,dialog{font-family:var(--ui-font)}
+h1,.seal,.money{font-family:var(--ui-font);font-variant-numeric:tabular-nums}
+h1{font-size:25px;font-weight:650;letter-spacing:.2px}.seal{font-weight:650}.money{font-weight:650;letter-spacing:-.7px}
+small,.note,.muted,.subheading,.weekday,.daytot,.groupcaption{color:#aaa9a4}
+#records .month-head{margin:10px 0;gap:8px}#records .month-head input{font-size:15px;font-weight:600}
+#records .month-head button{padding:7px 12px;min-height:36px}#records .panel.compact{padding:11px}
+#records .calendar{margin-top:7px;gap:2px}
+#records .weekday{padding:3px 0;font-size:12px;font-weight:500}
+#records .day{min-height:40px;padding:3px 1px;gap:2px;font-size:14px;font-weight:500;border-radius:7px;font-variant-numeric:tabular-nums}
+#records .day.selected{font-weight:650}#records .dots{height:4px;gap:3px}
+#records .seg button{padding:6px 8px;font-size:13px}
+#records #monthStats .divider{margin:10px 0 7px}
+#records .summary-line{margin:4px 0;font-size:12px}
+#records .dayhead strong{font-size:14px;font-weight:600}
+#records .txmain strong{font-size:14px;font-weight:550}
+#records .txamt{font-weight:600}
+@media(max-width:380px){#records .day{min-height:38px}#records .month-head input{max-width:142px}}
+
+/* Compact account ledger */
+#accounts .account-title{margin-bottom:4px;font-weight:650;font-size:22px}
+#accounts .account-subtitle{margin:0 0 14px;font-size:12px;color:#aaa9a4}
+#accounts .account-search{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+#accounts .account-search input{font-size:14px;padding:10px 12px}
+#accounts .currency-tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 16px;scrollbar-width:none}
+#accounts .currency-tabs button{flex:0 0 auto;padding:8px 13px;font-size:12px;border-radius:9px;background:#17181b;color:#b3b2ad;font-weight:550}
+#accounts .currency-tabs button.active{background:#332b1e;border-color:#a88b56;color:#ebd0a0}
+#accounts .account-group{padding:0;margin-bottom:12px;border-radius:14px;overflow:hidden}
+#accounts .account-group summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:13px 14px;background:#202023;cursor:pointer}
+#accounts .account-group summary::-webkit-details-marker{display:none}
+#accounts .group-meta{min-width:0;display:flex;align-items:center;gap:8px}
+#accounts .group-meta strong{font-size:14px;font-weight:650;white-space:nowrap}
+#accounts .group-meta small{font-size:10px;white-space:nowrap}
+#accounts .group-total{color:#e3c58b;font-size:16px;font-weight:650;font-variant-numeric:tabular-nums;text-align:right;overflow-wrap:anywhere}
+#accounts .group-total.neg{color:var(--red)}
+#accounts .group-chevron{width:14px;height:14px;flex:none;transform:rotate(90deg);color:#8e8a80}
+#accounts details:not([open]) .group-chevron{transform:rotate(0deg)}
+#accounts .account-list-inner{padding:0 13px}
+#accounts .account-btn{padding:9px 0;min-height:48px;gap:9px}
+#accounts .account-btn .txicon{width:28px;height:28px;flex:0 0 28px;border-radius:8px;background:#26231e}
+#accounts .account-btn .txicon .icon{width:16px;height:16px}
+#accounts .account-btn .txmain{min-width:0;flex:1}
+#accounts .account-btn .txmain strong{font-size:14px;font-weight:500;line-height:1.4;overflow-wrap:anywhere}
+#accounts .account-btn .account-value{font-size:14px;font-weight:600;color:#f0ede7;text-align:right;max-width:45%;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#accounts .account-btn .account-value.neg{color:var(--red)}
+#accounts .account-btn .account-value.zero{color:#959595}
+#accounts .account-btn>.icon{width:13px;height:13px;flex:none;color:#777873}
+#accounts .account-note{font-size:11px;margin:12px 2px;color:#a3a39e}
+#notice{cursor:pointer}
+
+/* Account custom ordering */
+#accounts .account-sort-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#accounts #accountSort{padding:7px 13px;font-size:13px;color:#d6b67a}
+#accounts #accountSort.sorting{background:#d6b67a;color:#17120b}
+#accounts .sort-row{display:flex;align-items:center;gap:9px;padding:9px 0;min-height:48px;border-bottom:1px solid var(--line)}
+#accounts .sort-row:last-child{border-bottom:0}
+#accounts .sort-row .txicon{width:28px;height:28px;flex:0 0 28px;border-radius:8px;background:#26231e}
+#accounts .sort-row .txicon .icon{width:16px;height:16px}
+#accounts .sort-row .txmain{min-width:0;flex:1}
+#accounts .sort-row .txmain strong{font-size:14px;font-weight:500;overflow-wrap:anywhere}
+#accounts .sort-row .account-value{font-size:14px;font-weight:600;color:#f0ede7;text-align:right;max-width:35%;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#accounts .sort-row .account-value.neg{color:var(--red)}
+#accounts .sort-row .account-value.zero{color:#959595}
+#accounts .sort-handle{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;flex:none;padding:8px 7px;background:transparent;border:0;color:var(--gold);font-size:19px;line-height:20px;min-width:34px}
+#accounts .sort-row.dragging{background:#30281b;outline:1px solid #b39357;border-radius:8px;opacity:.9}
+#accounts .sort-tools{display:flex;gap:3px;flex:none}
+#accounts .sort-tools button{padding:4px 5px;background:transparent;border:0;color:#d6b67a;font-size:15px}
+#accounts .sort-tools button:disabled{opacity:.23}
+#accounts #sortHint{font-size:12px;color:#d6b67a;margin:6px 0 13px}
+
+#accounts .account-view-toggle{margin:0 0 12px}
+#accounts .moze-account-group summary{background:transparent;padding:12px 1px;border-bottom:1px solid #ffffff15}
+#accounts .moze-account-group{background:transparent;border:0;border-radius:0;margin-bottom:16px}
+#accounts .moze-account-group .group-meta{gap:7px;flex:1}
+#accounts .moze-account-group .group-meta strong{font-size:14px}
+#accounts .moze-account-group .moze-group-totals{display:flex;flex-direction:column;gap:3px;align-items:flex-end;max-width:59%;margin-left:auto}
+#accounts .moze-account-group .group-total{font-size:13px;font-weight:550;color:#d6b67a}
+#accounts .moze-account-group .group-total.neg{color:var(--red)}
+#accounts .moze-account-group .account-list-inner{padding:0 2px}
+#accounts .moze-account-group .account-btn,#accounts .moze-account-group .sort-row{min-height:48px;padding:10px 0}
+#accounts .moze-account-group .account-value{font-size:14px;max-width:48%}
+#accounts .moze-account-group .sort-row .account-value{max-width:34%}
+
+#editor select{appearance:auto;-webkit-appearance:menulist;min-height:43px;font-size:16px;padding-right:8px}
+#editor input,#editor textarea{font-size:16px}
+#accounts .group-sort-row{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:9px 0}
+#accounts .group-sort-main,#accounts .group-sort-controls{display:flex;align-items:center;gap:9px}
+#accounts .group-sort-controls{padding-left:37px}
+#accounts .account-group-select{width:auto;min-width:104px;max-width:65%;font-size:12px;padding:6px 8px;flex:1}
+#accounts .group-sort-controls .sort-tools{margin-left:auto}
+
+/* Compact records controls; advanced filtering in a separate sheet */
+main:has(#records:not([hidden]))>header{margin-bottom:14px}
+main:has(#records:not([hidden]))>header h1{font-size:21px}
+main:has(#records:not([hidden]))>header .seal{width:32px;height:32px;font-size:18px}
+main:has(#records:not([hidden]))>header .brand{gap:9px}
+main:has(#records:not([hidden]))>header .topbtn{width:34px;height:34px}
+#records .records-title .page-title{font-size:20px;font-weight:600}
+#records .records-title .primary{padding:8px 10px;font-size:13px}
+#records .month-head{justify-content:flex-start;gap:6px;margin:8px 0}
+#records .month-head button{padding:5px 10px;min-height:32px}
+#records .month-head input{width:auto;min-width:0;max-width:145px;padding:6px 8px;height:34px;font-size:14px}
+#records .month-head .link{margin-left:auto;font-size:12px}
+#records .records-grid>div:first-child>.panel.compact{padding:9px 10px;border-radius:13px;margin-bottom:8px}
+#records .seg{padding:2px}
+#records .seg button{padding:5px 7px;font-size:12px}
+#records #monthStats .divider{margin:7px 0 5px}
+#records #monthStats>small{font-size:10px;line-height:1.4}
+#records #monthStats .summary-line{margin:3px 0;line-height:1.45;font-size:12px;font-variant-numeric:tabular-nums}
+#records #monthStats .stats-hint{color:#90918f;font-size:10px}
+#records #monthStats .empty{padding:7px 0;font-size:12px}
+#records .stickytools{margin:7px 0 4px;gap:6px}
+#records .stickytools input{height:36px;padding:7px 9px;font-size:13px}
+#records .stickytools button{height:36px;display:flex;align-items:center;gap:4px;padding:6px 9px;font-size:12px}
+#records .stickytools .icon{width:16px;height:16px}
+#records .stickytools .filter-active{color:var(--gold);border-color:#92774b;background:#2c251a}
+#records .records-filter-status{margin:4px 0 9px;min-height:20px;gap:8px}
+#records .records-filter-status small{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px}
+#records .records-filter-status .link{white-space:nowrap;font-size:11px}
+#records #listHeading{font-size:14px}
+#records .dayblock{margin:8px 0 12px}
+#records .dayhead{padding:9px 12px}
+#filters{padding:17px;width:min(92vw,390px);max-height:80vh}
+#filters .filter-dialog-title{margin-bottom:12px}
+#filters .filter-dialog-title h2{margin:0;font-size:17px}
+#filters label{margin-bottom:8px}
+#filters select{min-height:39px;padding:7px 9px;font-size:16px}
+#filters #advancedFilters{border-top:1px solid var(--line);margin:5px 0 12px}
+#filters #advancedFilters summary{cursor:pointer;padding:12px 0;color:var(--gold);font-size:13px}
+#filters .filter-advanced{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#filters .filter-advanced label:last-child{grid-column:1/-1}
+#filters .filter-actions .primary{flex:1;max-width:140px;margin-left:auto}
+
+/* Reports – compact black and gold */
+#reports .report-title{margin-bottom:12px}
+#reports .report-title .page-title{font-size:21px;font-weight:600}
+#reports .report-toolbar{display:flex;gap:8px;align-items:center}
+#reports .report-seg{flex:1}
+#reports .report-seg button{font-size:13px;padding:7px}
+#reports #reportCurrency{width:auto;min-width:105px;font-size:14px;padding:8px 10px}
+#reports .report-scope{margin-top:10px}
+#reports .report-scope button{padding:9px 6px;font-size:13px}
+#reports .report-multi-list{display:grid;gap:9px;margin-top:12px}
+#reports .report-currency-card{border:1px solid #ffffff1d;border-radius:11px;background:#ffffff04;padding:10px}
+#reports .report-currency-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;color:var(--gold);font-size:13px;font-weight:600}
+#reports .report-currency-heading small{font-size:10px;font-weight:400;color:#b8b6af}
+#reports .report-multi-note{font-size:11px;color:#aaa9a4;margin:8px 0 0}
+#reports .report-detail-switch{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:15px 0 2px;color:#d5c7ad;font-size:12px}
+#reports .report-detail-switch select{min-width:110px;width:auto;font-size:13px;padding:7px 9px}
+#reports .report-detail-switch[hidden]{display:none}
+#reports .report-detail-switch{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;margin:16px 0 6px}
+#reports .report-detail-switch label{margin:0;font-size:12px;color:#d5c7ad}
+#reports .report-detail-switch .report-fx-control{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:8px 10px;border:1px solid #ffffff18;border-radius:9px;background:#ffffff03}
+#reports .report-fx-input{display:flex;align-items:center;gap:5px;color:var(--gold);font-size:13px;font-variant-numeric:tabular-nums}
+#reports #reportFx{width:84px;min-width:0;font-size:14px;padding:5px 7px;text-align:right}
+#reports .report-converted-summary{margin:8px 0 14px;border:1px solid #b393574f;background:linear-gradient(128deg,#2d251a,#19191b 55%,#121316);border-radius:13px;padding:12px}
+#reports .report-converted-summary[hidden]{display:none}
+#reports .report-converted-summary .report-metrics{margin-top:8px}
+#reports .report-converted-note{margin:7px 0 0;font-size:11px;color:#aaa9a4;line-height:1.45}
+#reports .report-scope-note{font-size:11px;color:#aaa9a4;margin:8px 0 0;line-height:1.5}
+@media(min-width:700px){#reports .report-multi-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#reports .report-period{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0 12px}
+#reports .report-period button{min-width:34px;padding:5px 10px;font-size:17px}
+#reports .report-period input,#reports .report-period select{width:auto;max-width:165px;min-width:128px;text-align:center;font-size:14px;font-weight:600;padding:7px 9px}
+#reports .report-summary{background:linear-gradient(128deg,#2d251a,#19191b 50%,#121316);border:1px solid #b393574f;border-radius:16px;padding:15px 14px}
+#reports .report-summary-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#d5c7ad}
+#reports .report-summary-head small{font-size:10px}
+#reports .report-net{font-size:clamp(27px,7vw,39px);font-weight:650;letter-spacing:-.6px;font-variant-numeric:tabular-nums;margin:7px 0 1px;overflow-wrap:anywhere}
+#reports .report-net-note{font-size:11px;color:#aaa9a4;display:flex;gap:7px;align-items:center;margin-bottom:12px}
+#reports .report-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#reports .report-metric{min-width:0;background:#ffffff04;border:1px solid #ffffff12;border-radius:9px;padding:8px}
+#reports .report-metric span{font-size:11px;color:#b8b6af;display:block}
+#reports .report-metric strong{display:block;font-size:clamp(12px,3.65vw,18px);font-weight:650;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;margin:5px 0 2px}
+#reports .report-metric small{font-size:10px}
+#reports .report-compare{border-top:1px solid #ffffff13;margin-top:11px;padding-top:8px;display:flex;gap:10px;flex-wrap:wrap;color:#aaa9a4;font-size:11px}
+#reports .report-compare strong{font-variant-numeric:tabular-nums;font-weight:550}
+#reports .report-section-head{margin:18px 0 8px}
+#reports .report-section-head h2{margin:0;font-size:16px}
+#reports .report-section-head small{font-size:10px;color:#b1ada5}
+#reports .report-top-switch{display:flex;align-items:center;min-width:0;gap:4px;background:#151618;border:1px solid #ffffff18;border-radius:10px;padding:3px}
+#reports .report-top-switch button{font-size:13px;padding:7px 10px;white-space:nowrap;min-height:34px;border:0;border-radius:7px;color:#b1ada5;background:transparent;font-weight:550;line-height:1.2}
+#reports .report-top-switch button.active{color:#14120f;background:#d6b67a;font-weight:650}
+#reports .report-top-switch button:focus-visible{outline:2px solid #f1d9ae;outline-offset:2px}
+#reports .report-panel{padding:13px;margin:0;border-radius:13px}
+#reports .report-cat-overview{display:flex;align-items:center;gap:17px;margin:0 0 14px}
+#reports .report-ring{width:107px;height:107px;flex:0 0 107px;display:grid;place-items:center;border-radius:50%}
+#reports .report-ring-center{width:82px;height:82px;border-radius:50%;background:#191a1d;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+#reports .report-ring-center small{font-size:10px}
+#reports .report-ring-center strong{font-size:11px;color:var(--gold);max-width:78px;overflow-wrap:anywhere}
+#reports .report-cat-key{flex:1;min-width:0}
+#reports .report-cat-key>div{display:flex;align-items:center;gap:7px;margin:8px 0;font-size:12px}
+#reports .report-cat-key i{width:7px;height:7px;border-radius:50%;flex:0 0 7px}
+#reports .report-cat-key span{min-width:0;overflow-wrap:anywhere}
+#reports .report-cat-key b{margin-left:auto;font-size:12px;color:#cfc9bd;font-weight:550}
+#reports .report-cat-row{margin:9px 0}
+#reports .report-cat-row .row{font-size:12px;gap:8px}
+#reports .report-cat-row strong{font-weight:550;text-align:right}
+#reports .report-cat-row strong small{display:inline-block;min-width:35px;text-align:right;font-size:10px}
+#reports .report-bar{height:4px;background:#ffffff0b;border-radius:8px;overflow:hidden;margin-top:5px}
+#reports .report-bar i{display:block;height:100%;border-radius:8px}
+#reports .report-chart-legend{display:flex;justify-content:center;gap:15px;font-size:11px;margin:2px 0 6px}
+#reports .report-trend-svg{display:block;width:100%;height:auto;cursor:crosshair}
+#reports .report-chart-help{display:block;text-align:center;font-size:10px;margin:5px 0}
+#reports .report-chart-focus{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:11px;padding:8px;background:#111214;border-radius:7px}
+#reports .report-more{border-top:1px solid #ffffff13;margin-top:10px}
+#reports .report-more summary{color:var(--gold);font-size:12px;padding:10px 0 3px;cursor:pointer}
+#reports .report-trend-table>div{display:grid;grid-template-columns:42px repeat(3,minmax(0,1fr));gap:4px;font-size:11px;text-align:right;padding:7px 0;border-bottom:1px solid #ffffff0a;overflow-wrap:anywhere}
+#reports .report-trend-table>div span:first-child{text-align:left}
+#reports .report-trend-head{color:#aaa9a4;font-size:10px}
+#reports .report-top{padding:0 9px}
+#reports .report-top .tx{padding:12px 4px;gap:8px}
+#reports .report-top .txmain strong{font-size:13px;font-weight:550}
+#reports .report-top .txmain small{font-size:11px}
+#reports .report-top .txamt{font-size:13px}
+#reports .report-top .tx>.icon{width:13px;height:13px;color:#777873;flex:none}
+#reports .report-top-rank,#reports .report-rank{color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums}
+#reports .report-top-rank{width:21px;height:26px;display:grid;place-items:center;flex:none;font-size:12px}
+#reports .report-rank{margin-right:8px}
+#reports .report-account-block+.report-account-block{border-top:1px solid #ffffff13;padding-top:10px;margin-top:8px}
+#reports .report-data-row{padding:7px 0;border-bottom:1px solid #ffffff0b;font-size:12px}
+#reports .report-data-row strong{font-weight:550;overflow-wrap:anywhere;text-align:right}
+#reports .report-data-row:last-child{border-bottom:0}
+#reports .report-empty{padding:11px 0 0;text-align:center;color:#aaa9a4;font-size:12px}
+#reports .report-note{font-size:10px;margin:14px 0}
+main:has(#reports:not([hidden]))>header{margin-bottom:14px}
+main:has(#reports:not([hidden]))>header h1{font-size:21px}
+main:has(#reports:not([hidden]))>header .seal{width:32px;height:32px;font-size:18px}
+main:has(#reports:not([hidden]))>header .brand{gap:9px}
+@media(min-width:700px){#reports .report-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start}#reports .report-summary{padding:20px}#reports .report-metric strong{font-size:20px}}
+
+/* Unified page alignment: shared header, title, control row */
+:root{--page-title-size:21px;--page-title-height:40px;--page-gap:12px;--header-control:36px}
+main>header,main:has(#records:not([hidden]))>header,main:has(#reports:not([hidden]))>header{height:44px;min-height:44px;margin:0 0 16px;align-items:center}
+main>header .brand,main:has(#records:not([hidden]))>header .brand,main:has(#reports:not([hidden]))>header .brand{gap:10px;align-items:center}
+main>header .seal,main:has(#records:not([hidden]))>header .seal,main:has(#reports:not([hidden]))>header .seal{width:34px;height:34px;font-size:18px;flex:0 0 34px}
+main>header h1,main:has(#records:not([hidden]))>header h1,main:has(#reports:not([hidden]))>header h1{font-size:21px;font-weight:650;line-height:1.2;letter-spacing:.15px;margin:3px 0 0}
+main>header .eyebrow{font-size:9px;line-height:1.2;letter-spacing:2.3px}
+main>header .topbtn,main:has(#records:not([hidden]))>header .topbtn,main:has(#reports:not([hidden]))>header .topbtn{width:var(--header-control);height:var(--header-control);min-width:var(--header-control);padding:0;display:grid;place-items:center;align-self:center}
+main>header .topbtn .icon{width:20px;height:20px}
+main>section>.shared-page-heading,#records>.records-title,#reports>.report-title,#accounts>.account-sort-head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:var(--page-title-height);height:auto;margin:0 0 var(--page-gap);padding:0}
+main>section .shared-page-heading>.page-title,#records>.records-title>.page-title,#reports>.report-title>.page-title,#accounts>.account-sort-head>.page-title{font-size:var(--page-title-size);font-weight:600;line-height:1.35;letter-spacing:.2px;margin:0;padding:0}
+#records>.records-title>.primary,#accounts>.account-sort-head>button{height:34px;padding:0 11px;font-size:13px;white-space:nowrap}
+#reports>.report-title>.link{height:34px;padding:0 10px;white-space:nowrap}
+#records .month-head,#reports .report-period{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(124px,142px) 34px minmax(0,1fr);gap:6px;align-items:center;justify-items:stretch;margin:0 0 12px}
+#reports .report-period{margin-top:10px}
+#records .month-head>button:first-child,#reports .report-period>button:first-child{grid-column:2;grid-row:1}
+#records .month-head>input,#reports .report-period>input,#reports .report-period>select{grid-column:3;grid-row:1;box-sizing:border-box;width:100%;min-width:0;max-width:none;height:36px;padding:5px 7px;margin:0;text-align:center;font-size:14px;font-weight:600}
+#records .month-head>button[aria-label="下個月"],#reports .report-period>button[aria-label="下一期"]{grid-column:4;grid-row:1}
+#records .month-head>button[aria-label],#reports .report-period>button[aria-label]{display:grid;place-items:center;height:36px;width:34px;min-height:36px;min-width:34px;padding:0;margin:0;font-size:18px;line-height:1}
+#records .month-head>.link{grid-column:5;grid-row:1;justify-self:end;margin:0;padding:0;font-size:12px;white-space:nowrap}
+@media(max-width:360px){#records .month-head,#reports .report-period{grid-template-columns:minmax(0,1fr) 32px minmax(116px,128px) 32px minmax(0,1fr);gap:4px}#records .month-head>button[aria-label],#reports .report-period>button[aria-label]{width:32px;min-width:32px}}
+
+/* Shared visual rhythm – overview and accounts */
+:root{--surface-radius:13px;--surface-pad:13px;--section-gap:18px;--section-title-size:16px;--control-height:36px;--row-icon:28px;--row-height:48px}
+#home .home-currency{width:auto;min-width:76px;height:var(--control-height);padding:5px 9px;font-size:14px;margin:0}
+#home .home-period{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(124px,142px) 34px minmax(0,1fr);align-items:center;gap:6px;margin:0 0 12px}
+#home .home-period>button[aria-label="上個月"]{grid-column:2;grid-row:1}
+#home .home-period>input{grid-column:3;grid-row:1;box-sizing:border-box;width:100%;min-width:0;max-width:none;height:36px;padding:5px 7px;margin:0;text-align:center;font-size:14px;font-weight:600}
+#home .home-period>button[aria-label="下個月"]{grid-column:4;grid-row:1}
+#home .home-period>button[aria-label]{display:grid;place-items:center;height:36px;width:34px;min-width:34px;padding:0;margin:0;font-size:18px;line-height:1}
+#home .home-period>.link{grid-column:5;grid-row:1;justify-self:end;margin:0;padding:0;font-size:12px;white-space:nowrap}
+#home .hero{border-radius:16px;padding:15px 14px;margin-bottom:12px}
+#home .hero .money{font-size:clamp(27px,7vw,39px);font-weight:650;letter-spacing:-.6px;margin:7px 0 4px}
+#home .hero .divider{margin:12px 0 10px}
+#home .metrics{gap:6px}
+#home .metrics .metric{padding:8px;border-radius:9px}
+#home .metrics .metric strong{font-size:clamp(12px,3.65vw,18px);font-weight:650;margin:5px 0 2px;line-height:1.35}
+#home .metrics .metric small{font-size:11px}
+#home .hero .note{margin-top:10px}
+#home .shortcuts{gap:8px}
+#home .shortcut{padding:10px 5px;gap:6px;border-radius:var(--surface-radius);font-size:12px;min-height:60px}
+#home .shortcut .icon{width:22px;height:22px}
+#home .section-head,#reports .report-section-head{margin:var(--section-gap) 0 8px;min-height:22px;align-items:center}
+#home .section-head h2,#reports .report-section-head h2{font-size:var(--section-title-size);font-weight:600;margin:0;line-height:1.4}
+#home .section-head small,#home .section-head .link,#reports .report-section-head small{font-size:11px;line-height:1.4}
+#home .home-grid .panel{padding:var(--surface-pad);border-radius:var(--surface-radius);margin:0}
+#home .donut{width:107px;height:107px;flex-basis:107px}
+#home .donut-center{width:82px;height:82px}
+#home .chart-layout{gap:17px}
+#home .donut-center strong{font-size:11px;color:var(--gold)}
+#home .legend .row{font-size:12px;gap:8px;margin:8px 0}
+#home #homeAccounts{padding:0 13px}
+#home #homeAccounts .account-btn{min-height:var(--row-height);padding:9px 0;gap:9px;display:grid;grid-template-columns:var(--row-icon) minmax(0,1fr) auto 13px}
+#home #homeAccounts .txicon{width:var(--row-icon);height:var(--row-icon);border-radius:8px}
+#home #homeAccounts .txicon .icon{width:16px;height:16px}
+#home #homeAccounts .txmain strong{font-size:14px;font-weight:500}
+#home #homeAccounts .account-value{font-size:14px;font-weight:600;color:#f0ede7;text-align:right;max-width:135px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#home #homeAccounts .account-value.neg{color:var(--red)}
+#home #homeAccounts .account-value.zero{color:#959595}
+#home #homeAccounts .account-btn>.icon{width:13px;height:13px;color:#777873}
+#home #recent{padding:0 9px}
+#home #recent .tx{padding:12px 4px;gap:8px}
+#home #recent .txicon{width:32px;height:32px;flex:0 0 32px;border-radius:9px}
+#home #recent .txicon .icon{width:18px;height:18px}
+#home #recent .txmain strong{font-size:13px;font-weight:550}
+#home #recent .txmain small{font-size:11px}
+#home #recent .txamt{font-size:13px}
+#home #recent .tx>.icon{width:13px;height:13px;color:#777873;flex:none}
+#accounts>.account-sort-head{margin-bottom:8px}
+#accounts .account-subtitle{margin:0 0 10px;font-size:11px;line-height:1.5}
+#accounts .account-view-toggle{margin:0 0 8px;padding:2px}
+#accounts .account-view-toggle button{font-size:13px;padding:7px;min-height:32px}
+#accounts .account-search{margin:0 0 8px}
+#accounts .account-search input{height:var(--control-height);padding:7px 9px;font-size:13px}
+#accounts .currency-tabs{gap:5px;margin:0 0 12px}
+#accounts .currency-tabs button{flex:1 0 auto;min-height:32px;padding:6px 8px;font-size:12px;white-space:nowrap}
+#accounts .account-group{border-radius:var(--surface-radius);margin-bottom:12px}
+#accounts .moze-account-group{border-radius:0;margin-bottom:var(--section-gap)}
+#accounts .account-group summary{display:grid;grid-template-columns:minmax(0,1fr) auto 14px;align-items:center;gap:9px}
+#accounts .moze-account-group summary{padding:9px 2px;min-height:36px}
+#accounts .group-meta{min-width:0}
+#accounts .group-meta strong{font-size:14px;font-weight:600}
+#accounts .group-total{font-size:14px;font-weight:600;justify-self:end;text-align:right;font-variant-numeric:tabular-nums}
+#accounts .moze-account-group summary{grid-template-columns:minmax(0,1fr) max-content 14px}
+#accounts .moze-account-group .moze-group-totals{justify-self:end;max-width:none;min-width:max-content;margin:0;text-align:right;gap:3px}
+#accounts .group-total{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+#accounts .moze-account-group .group-total{font-size:13px}
+#accounts .group-chevron{width:14px;height:14px;display:grid;place-items:center}
+#accounts .group-chevron .icon{width:14px;height:14px}
+#accounts .account-btn{display:grid;grid-template-columns:var(--row-icon) minmax(0,1fr) auto 13px;min-height:var(--row-height);padding:9px 0;gap:9px}
+#accounts .account-btn .account-value,#accounts .moze-account-group .account-btn .account-value{max-width:135px;justify-self:end;text-align:right}
+#accounts .account-btn .txmain strong{line-height:1.4;font-weight:500}
+#accounts .account-btn>.icon{width:13px;height:13px;justify-self:end}
+#accounts .account-note{font-size:10px;line-height:1.65;margin-top:14px}
+@media(max-width:360px){#home .home-period{grid-template-columns:minmax(0,1fr) 32px minmax(116px,128px) 32px minmax(0,1fr);gap:4px}#home .home-period>button[aria-label]{width:32px;min-width:32px}#home #homeAccounts .account-value,#accounts .account-btn .account-value{max-width:115px}}
+@media(min-width:700px){#home .hero{padding:20px}#home .metrics .metric strong{font-size:20px}#home .home-grid{gap:0 18px}}
+</style></head><body><main><header><div class="brand"><div class="seal">K</div><div><div class="eyebrow">PRIVATE LEDGER</div><h1>KOTO Finance</h1></div></div><button class="topbtn" onclick="go('settings')" aria-label="設定" title="設定"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.09a2 2 0 0 1 1 1.73v.51a2 2 0 0 1-1 1.73l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.38a2 2 0 0 0-.73-2.73l-.15-.09a2 2 0 0 1-1-1.73v-.51a2 2 0 0 1 1-1.73l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button></header><div id="notice" class="panel status" hidden></div><div class="panel" id="kfCloudStatus" style="padding:10px 12px;margin-bottom:12px"><div class="row"><small id="kfCloudBadge">雲端尚未登入｜本機資料保留</small><button class="link" type="button" onclick="go('settings');document.getElementById('kfCloudPanel').scrollIntoView({block:'start'})">雲端同步</button></div></div>
+<section id="home"><div class="row shared-page-heading"><div class="page-title">財務總覽</div><select id="currency" class="home-currency" aria-label="幣別"></select></div><div class="home-period"><button type="button" aria-label="上個月" onclick="moveHomeMonth(-1)">‹</button><input id="month" type="month" aria-label="月份"><button type="button" aria-label="下個月" onclick="moveHomeMonth(1)">›</button><button type="button" class="link" onclick="homeCurrentMonth()">本月</button></div><div class="hero"><div class="row"><small style="color:#d5c7ad">帳戶餘額合計・試算</small><button class="link" onclick="togglePrivacy()" aria-label="隱藏或顯示金額"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div><div class="money" id="balance">—</div><small id="balanceCaption"></small><div class="divider"></div><div class="metrics"><div class="metric"><small>本月收入</small><strong class="pos" id="income">—</strong></div><div class="metric"><small>本月支出</small><strong class="neg" id="expense">—</strong></div><div class="metric"><small>本月淨額</small><strong class="gold" id="net">—</strong></div></div><p class="note">餘額依全部歷史交易試算，未與銀行對帳；收支不含轉帳及餘額調整。</p></div><div class="shortcuts"><button class="shortcut" onclick="newEntry('收入')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>收入</button><button class="shortcut" onclick="newEntry('支出')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>支出</button><button class="shortcut" onclick="newEntry('轉帳')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17l-4-4M21 16H4l4 4"/></svg>轉帳</button><button class="shortcut" onclick="go('accounts')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 9h18M16 15h2"/></svg>帳戶</button></div><div class="home-grid"><div><div class="section-head row"><h2>支出分析</h2><small>主類別</small></div><div class="panel"><div id="categories"></div></div><div class="section-head row"><h2>帳戶概覽</h2><button class="link" onclick="go('accounts')">查看全部 ›</button></div><div class="panel" id="homeAccounts"></div></div><div><div class="section-head row"><h2>近期交易</h2><button class="link" onclick="openRecords()">查看全部 ›</button></div><div class="panel compact" id="recent"></div></div></div></section>
+<section id="records" hidden><div class="row records-title"><div class="page-title">交易明細</div><button class="primary" onclick="newEntry('支出',selectedDay)">＋ 記帳</button></div><div class="month-head"><button onclick="moveMonth(-1)" aria-label="上個月">‹</button><input id="rmonth" type="month" aria-label="明細月份"><button onclick="moveMonth(1)" aria-label="下個月">›</button><button class="link" onclick="currentMonth()">本月</button></div><div class="records-grid"><div><div class="panel compact"><div class="seg"><button id="calMode" class="active" onclick="setMode(true)">月曆</button><button id="listMode" onclick="setMode(false)">列表</button></div><div id="calendar" class="calendar"></div><div id="monthStats"></div></div><div class="stickytools"><input id="search" placeholder="搜尋交易、商家、備註"><button id="filterButton" onclick="toggleFilters()"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"/></svg><span id="filterButtonLabel">篩選</span></button></div><div class="row records-filter-status"><small id="filterInfo"></small><button class="link" onclick="selectDay('')">顯示整月</button></div></div><div><div class="row"><h2 id="listHeading" style="margin:0">整月紀錄</h2><small id="count"></small></div><div id="list"></div><div class="row" id="pagination"><button id="prev" onclick="page--;renderRecords()">上一頁</button><small id="pages"></small><button id="next" onclick="page++;renderRecords()">下一頁</button></div></div></div></section>
+<section id="accounts" hidden><div class="account-sort-head"><div class="page-title account-title">帳戶</div><button id="accountSort" type="button" onclick="toggleAccountSort()">排序</button></div><p id="sortHint" hidden>使用下拉選單調整分組，或按住拖曳圖示上下移動。完成後點選「完成」。</p><p class="account-subtitle">點選帳戶查看明細</p><div class="seg account-view-toggle"><button id="accountViewGroup" type="button" onclick="setAccountView('group')">帳戶分組</button><button id="accountViewCurrency" type="button" onclick="setAccountView('currency')">依幣別</button></div><div class="account-search"><input id="accountSearch" type="search" placeholder="搜尋帳戶" aria-label="搜尋帳戶" autocomplete="off"></div><div id="accountCurrencyTabs" class="currency-tabs" aria-label="幣別篩選"></div><div id="accountList"></div><p class="account-note">金額依匯入紀錄試算，尚未與銀行對帳。不同幣別分別統計。未確認分組的帳戶保留於「未分類」。</p></section>
+<section id="reports" hidden>
+<div class="row report-title"><div class="page-title">收支報表</div><button class="link" type="button" onclick="reportToday()">本期</button></div>
+<div class="report-toolbar"><div class="seg report-seg"><button id="reportMonthMode" class="active" onclick="setReportMode('month')">月報</button><button id="reportYearMode" onclick="setReportMode('year')">年報</button></div><select id="reportCurrency" aria-label="報表幣別"></select></div>
+<div class="seg report-scope" aria-label="報表收支範圍"><button id="reportScopeAll" class="active" aria-pressed="true" type="button" onclick="setReportScope('all')">全部</button><button id="reportScopePersonal" aria-pressed="false" type="button" onclick="setReportScope('personal')">個人</button><button id="reportScopeBusiness" aria-pressed="false" type="button" onclick="setReportScope('business')">代購</button></div>
+<div class="report-period"><button type="button" onclick="moveReport(-1)" aria-label="上一期">‹</button><input type="month" id="reportMonth" aria-label="報表月份"><select id="reportYear" aria-label="報表年份" hidden></select><button type="button" onclick="moveReport(1)" aria-label="下一期">›</button></div>
+<div id="reportSummary" class="report-summary"></div>
+<p id="reportScopeNote" class="report-scope-note" hidden></p>
+<div id="reportEmpty" class="report-empty" hidden>本期沒有一般收支紀錄，可切換幣別或期間。</div>
+<div id="reportDetailSwitch" class="report-detail-switch" hidden><label for="reportDetailCurrency">下方總額換算幣別</label><select id="reportDetailCurrency" aria-label="總額換算幣別"></select><div class="report-fx-control"><label for="reportFx">自訂參考匯率</label><div class="report-fx-input"><span>¥1 = NT$</span><input id="reportFx" type="number" inputmode="decimal" min="0.0001" max="10" step="0.0001" value="0.21" aria-label="每一日幣折合台幣的參考匯率"></div></div></div>
+<div id="reportConvertedSummary" class="report-converted-summary" hidden></div>
+<div class="report-grid">
+<div><div class="row report-section-head"><h2>支出結構</h2><small>主類別</small></div><div class="panel report-panel" id="reportCategories"></div></div>
+<div><div class="row report-section-head"><h2>收支趨勢</h2><small id="reportTrendCaption"></small></div><div class="panel report-panel" id="reportTrend"></div></div>
+<div><div class="row report-section-head"><div class="report-top-switch" role="group" aria-label="收支排行"><button id="reportTopOut" type="button" class="active" aria-pressed="true" onclick="setReportTopMode('out')">最大支出</button><button id="reportTopIn" type="button" aria-pressed="false" onclick="setReportTopMode('in')">最大收入</button></div><small>TOP 5</small></div><div class="panel report-panel report-top" id="reportTop" aria-label="最大支出前五筆"></div></div>
+<div><div class="row report-section-head"><h2>帳戶分析</h2><small>按收支統計</small></div><div class="panel report-panel" id="reportAccounts"></div></div>
+</div>
+<p class="note report-note">報表依選定範圍、幣別與原始記錄試算。原幣明細各自列示；日幣及台幣合計依自訂參考匯率換算（非銀行即時匯率），不更動原始金額。美元、韓元等幣別仍獨立顯示，不納入日台幣合計。代購依主／子類別中的「代購」分類；個人包含尚未分類為代購的收支。收入、支出含原有手續費及折扣計算；退款及折扣沖減支出，不含轉帳、初始金額、餘額調整及應收應付。淨收支不等於代購利潤；儲蓄率為淨收支 ÷ 收入。</p></section><section id="settings" hidden><div class="row shared-page-heading"><div class="page-title">資料管理</div></div><div class="panel" id="kfCloudPanel"><h3>雲端同步</h3><p class="note">使用買賣 App 相同登入帳號。第一次請在保存完整記帳資料的裝置上傳本機帳本；系統不會自行覆蓋既有紀錄。</p><form id="kfLogin"><label>電子郵件<input id="kfEmail" type="email" autocomplete="username" required></label><label>密碼<input id="kfPassword" type="password" autocomplete="current-password" required></label><button class="primary" type="submit">登入雲端</button></form><div id="kfSignedIn" hidden><p id="kfOwner" class="note"></p><div class="row wrap"><button id="kfSync" class="primary" type="button">立即同步</button><button id="kfUpload" type="button" hidden>首次上傳本機帳本</button><button id="kfDownload" type="button" hidden>下載雲端帳本</button><button id="kfLogout" type="button">登出</button></div></div><p id="kfStatus" class="note status">等待登入</p><p class="note">本機及雲端若同時修改，系統會停止覆蓋並提示備份；網路中斷時仍保留本機資料。</p><div id="kfInbox" hidden><div class="divider"></div><h3>雲端待入帳</h3><p class="note">確認使用現有的帳戶及分類後入帳，避免重複或錯誤分類。</p><div id="kfInboxItems"></div></div></div><div class="panel"><h3>匯入 MOZE CSV</h3><p class="note">保留 16 欄及相同紀錄出現次數。重複匯入按完整欄位比對。</p><input id="file" type="file" accept=".csv,text/csv"><p id="importStatus" class="note status"></p><button id="importBtn" class="primary" disabled>確認匯入</button></div><div class="panel"><h3>備份與還原</h3><p class="note">本機仍使用原本的 IndexedDB；登入並完成首次同步後才有雲端副本。請保留 JSON 備份。</p><div class="row wrap"><button onclick="exportCSV(rows,'KOTO_Finance_backup.csv')">完整 CSV</button><button onclick="backup()">JSON 備份</button></div><p class="note">選擇 JSON 備份還原（確認後替換本機紀錄）</p><input id="restore" type="file" accept=".json,application/json"></div><div class="panel"><h3>匯出至 MOZE</h3><p class="note">只匯出本系統新增且未標記匯入的支援類型；成功匯入 MOZE 後再標記。</p><div class="row wrap"><button onclick="exportNew()">下載 MOZE.csv</button><button onclick="markExported()">標記已匯入</button></div><p id="pending" class="note"></p></div><div class="panel"><h3>試算規則</h3><p class="note">金額保留正負號；手續費扣除、折扣加回。轉帳、應收付、初始金額、調整不列入一般收支。折扣及應收付需與實際帳戶核對。已新增帳務雲端同步；尚未串接銀行或電子發票。</p><small>BLACK & GOLD · V1.3.0 CLOUD</small></div></section></main>
+<nav><button data-tab="home" onclick="go('home')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3z"/></svg>總覽</button><button data-tab="accounts" onclick="go('accounts')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 9h18M16 15h2"/></svg>帳戶</button><button class="add" onclick="newEntry()"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>記帳</button><button data-tab="records" onclick="go('records')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></svg>明細</button><button data-tab="reports" onclick="go('reports')"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M6 15l5-6 4 4 5-8"/></svg>報表</button></nav>
+<dialog id="filters" aria-labelledby="filterTitle"><div class="row filter-dialog-title"><h2 id="filterTitle">篩選交易</h2><button type="button" class="link" onclick="closeFilters()">關閉</button></div><div class="filter-basic"><label>帳戶<select id="raccount"></select></label><div class="grid"><label>類型<select id="rtype"></select></label><label>幣別<select id="rcurrency"></select></label></div></div><details id="advancedFilters"><summary>進階篩選</summary><div class="filter-advanced"><label>主類別<select id="rcat"></select></label><label>子類別<select id="rsub"></select></label><label>專案<select id="rproject"></select></label></div></details><div class="row filter-actions"><button type="button" onclick="resetFilters()">清除</button><button type="button" class="link" onclick="exportCSV(filtered(),'篩選紀錄.csv')">匯出</button><button type="button" class="primary" onclick="closeFilters()">完成</button></div></dialog><dialog id="detail"><div class="row"><h2 style="margin:0">交易詳情</h2><button onclick="closeDetail()">關閉</button></div><div id="detailBody"></div><div class="row"><button id="detailEdit" class="primary">編輯交易</button><button onclick="closeDetail()">返回</button></div></dialog>
+<dialog id="editor"><form id="form"><div class="row" style="margin-bottom:14px"><h2 id="editTitle" style="margin:0">新增記帳</h2><button type="button" onclick="editor.close()">關閉</button></div><div class="grid"><label>記錄類型<select id="type"></select></label><label>幣別<select id="cc" required></select></label></div><label>帳戶<select id="acc" required></select></label><div id="transferFields" hidden><label>轉入帳戶<select id="dest"></select></label><div class="grid"><label>轉入幣別<select id="destCur"></select></label><label>轉入金額<input id="destAmt" type="number" min="0.01" step="any"></label></div></div><div class="grid"><label>金額（絕對值）<input id="amt" type="number" min="0" step="any" required></label><label>手續費<input id="fee" type="number" min="0" step="any" value="0"></label></div><label>折扣<input id="discount" type="number" min="0" step="any" value="0"></label><div class="grid"><label>主類別<select id="cat" required></select></label><label>子類別<select id="sub" required></select></label></div><label>名稱<input id="name" maxlength="30"></label><label>商家<select id="merchant"></select></label><div class="grid"><label>日期<input id="date" type="date" required></label><label>時間<input id="time" type="time" value="09:00"></label></div><label>專案<select id="project"></select></label><label>描述<textarea id="memo" maxlength="300"></textarea></label><label>標籤<input id="tags" placeholder="#代購;#進貨"></label><label>對象<select id="person"></select></label><div class="row"><button type="button" class="danger" id="deleteBtn" hidden>刪除</button><button class="primary" type="submit">儲存紀錄</button></div></form></dialog>
+<datalist id="currencies"></datalist><datalist id="accountOptions"></datalist><datalist id="catOptions"></datalist><datalist id="subOptions"></datalist><datalist id="projectOptions"></datalist><script>const ICONS={"home":"<path d=\"M3 10 12 3l9 7v11h-6v-7H9v7H3z\"/>","list":"<path d=\"M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1\"/>","plus":"<path d=\"M12 5v14M5 12h14\"/>","wallet":"<rect x=\"3\" y=\"5\" width=\"18\" height=\"15\" rx=\"3\"/><path d=\"M3 9h18M16 15h2\"/>","settings":"<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2\"/>","up":"<path d=\"M12 19V5m-6 6 6-6 6 6\"/>","down":"<path d=\"M12 5v14m-6-6 6 6 6-6\"/>","transfer":"<path d=\"M3 8h17l-4-4M21 16H4l4 4\"/>","eye":"<path d=\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","calendar":"<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4m8-4v4\"/>","food":"<path d=\"M5 3v7m4-7v7M5 7h4m-2 3v11M15 3v10h4V3m-2 10v8\"/>","bag":"<path d=\"M4 8h16l1 13H3zM8 8V6a4 4 0 0 1 8 0v2\"/>","train":"<rect x=\"5\" y=\"3\" width=\"14\" height=\"15\" rx=\"3\"/><path d=\"M5 11h14M9 18l-3 3m9-3 3 3\"/>","bank":"<path d=\"m3 9 9-6 9 6H3Zm2 11h14M7 10v8m5-8v8m5-8v8\"/>","chevron":"<path d=\"m9 5 7 7-7 7\"/>","filter":"<path d=\"M4 6h16M7 12h10m-7 6h4\"/>","chart":"<path d=\"M4 20V10m5 10V4m6 16v-7m5 7V7\"/>"};
+
+'use strict';
+const H=['帳戶','幣種','記錄類型','主類別','子類別','金額','手續費','折扣','名稱','商家','日期','時間','專案','描述','標籤','對象'],types=['支出','收入','轉出','轉入','應收款項','應付款項','餘額調整','退款','初始金額','折扣','紅利回饋','手續費'],supported=types.slice(0,8),$=id=>document.getElementById(id),editor=$('editor'),detail=$('detail');
+let rows=[],db,page=0,preview=null,editing=null,tab='home',ready=false,busy=false,privacy=false,selectedDay='',calMode=true,accountLinks=[];
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),num=x=>Number(x||0),fmt=(x,c)=>c+' '+x.toLocaleString('zh-TW',{maximumFractionDigits:2}),show=(x,c)=>privacy?'••••••':fmt(x,c),uniq=a=>[...new Set(a.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+const icon=k=>'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">'+(ICONS[k]||ICONS.wallet)+'</svg>';
+function today(){let d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function dateKey(x){let m=String(x||'').match(/^(\d{4})[/-](\d{1,2})[/-](\d{1,2})$/);return m?m[1]+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0'):''}
+const uid=()=>crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2);
+let noticeTimeout;function notify(t){clearTimeout(noticeTimeout);$('notice').hidden=!t;$('notice').textContent=t;if(/^(匯入完成。|已儲存。|已刪除。|已標記。|備份已還原。)$/.test(t))noticeTimeout=setTimeout(()=>{$('notice').hidden=true},3000)}
+function openDB(){return new Promise((ok,no)=>{let q=indexedDB.open('koto-finance-v1',1);q.onupgradeneeded=()=>q.result.createObjectStore('ledger');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})}
+function load(){return new Promise((ok,no)=>{let q=db.transaction('ledger').objectStore('ledger').get('rows');q.onsuccess=()=>ok(q.result||[]);q.onerror=()=>no(q.error)})}
+async function commit(next){if(!ready||busy)throw Error('儲存尚未就緒');busy=true;try{await new Promise((ok,no)=>{let t=db.transaction('ledger','readwrite');t.objectStore('ledger').put(next,'rows');t.oncomplete=ok;t.onerror=()=>no(t.error);t.onabort=()=>no(t.error)});rows=next;refresh()}finally{busy=false}}
+function options(id,arr,first){let e=$(id),old=e.value;e.innerHTML=(first===undefined?'':'<option value="">'+esc(first)+'</option>')+arr.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join('');if([...e.options].some(o=>o.value===old))e.value=old}
+function datalist(id,arr){$(id).innerHTML=arr.map(x=>'<option value="'+esc(x)+'"></option>').join('')}
+function refresh(){let cs=uniq(['JPY','TWD',...rows.map(r=>r.v[1])]),ac=uniq(rows.map(r=>r.v[0]));options('currency',cs);reportCurrencyOptions(cs);options('rcurrency',cs,'所有幣別');options('raccount',ac,'所有帳戶');options('rtype',types,'所有類型');options('rproject',uniq(rows.map(r=>r.v[12])),'所有專案');options('rcat',uniq(rows.map(r=>r.v[3])),'所有主類別');options('rsub',uniq(rows.map(r=>r.v[4])),'所有子類別');datalist('currencies',cs);datalist('accountOptions',ac);datalist('catOptions',uniq(rows.map(r=>r.v[3])));datalist('subOptions',uniq(rows.map(r=>r.v[4])));datalist('projectOptions',uniq(rows.map(r=>r.v[12])));$('pending').textContent='尚未標記匯入 MOZE：'+pending().length+' 筆（不含歷史匯入）';render()}
+function delta(r){let v=r.v;return num(v[5])-Math.abs(num(v[6]))+Math.abs(num(v[7]))}
+function kind(r){let t=r.v[2];return ['收入','紅利回饋'].includes(t)?'in':['支出','手續費','退款','折扣'].includes(t)?'out':'other'}
+function order(a,b){return (dateKey(b.v[10])+b.v[11]).localeCompare(dateKey(a.v[10])+a.v[11])}
+function sums(rr){let m=new Map();for(let r of rr){let c=r.v[1]||'未填幣別',a=m.get(c)||{inc:0,out:0};if(kind(r)==='in')a.inc+=delta(r);if(kind(r)==='out')a.out-=delta(r);m.set(c,a)}return [...m]}
+function titleOf(v){return v[8]||v[9]||v[4]||v[2]}
+function txIcon(v){if(v[2]==='轉入'||v[2]==='轉出')return 'transfer';if(v[2]==='收入')return 'down';let s=v[3]+v[4];return /飲食|餐|早餐|晚餐/.test(s)?'food':/購物|代購|商品/.test(s)?'bag':/交通|車|電車/.test(s)?'train':'wallet'}
+function detailMoney(n,c){let symbol={JPY:'¥',TWD:'$',USD:'US$',KRW:'₩'}[c]||c+' ';return privacy?'••••••':(n<0?'−':'')+symbol+Math.abs(n).toLocaleString('zh-TW',{maximumFractionDigits:2})}
+function entry(r,home=false){let v=r.v,n=delta(r),k=kind(r),id=esc(r.id);return '<button class="tx" data-tx="'+id+'"><span class="txicon">'+icon(txIcon(v))+'</span><span class="txmain"><strong>'+esc(titleOf(v))+'</strong><small>'+esc((home?(v[10]||'初始')+' · ':v[11]?v[11]+' · ':'')+v[0]+' · '+v[3]+'/'+v[4])+'</small>'+(v[12]?'<span class="pill">'+esc(v[12])+'</span>':'')+'</span><span class="txamt '+(k==='other'?'gold':n<0?'neg':'pos')+'">'+esc(detailMoney(n,v[1]))+'<small>'+esc(v[2])+'</small></span>'+icon('chevron')+'</button>'}
+function accountRows(rr){let a=new Map();for(let r of rr){let k=JSON.stringify([r.v[0],r.v[1]]);a.set(k,(a.get(k)||0)+delta(r))}return [...a].map(([k,n])=>[...JSON.parse(k),n])}
+function accountHtml(a){return a.map(([name,c,n])=>{let idx=accountLinks.push([name,c])-1;return '<button class="account-btn" data-account="'+idx+'"><span class="txicon">'+icon(accountIcon(name))+'</span><span class="txmain"><strong>'+esc(name)+'</strong></span><strong class="account-value '+(n<0?'neg':n===0?'zero':'')+'">'+esc(detailMoney(n,c))+'</strong>'+icon('chevron')+'</button>'}).join('')||'<div class="empty">尚無帳戶資料</div>'}
+function moveHomeMonth(n){let [y,m]=($('month').value||today().slice(0,7)).split('-').map(Number),d=new Date(y,m-1+n,1);$('month').value=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');renderHome()}
+function homeCurrentMonth(){$('month').value=today().slice(0,7);renderHome()}
+function renderHome(){accountLinks=[];let c=$('currency').value,m=$('month').value,all=rows.filter(r=>r.v[1]===c),rr=all.filter(r=>dateKey(r.v[10])&&dateKey(r.v[10]).startsWith(m));let inc=0,out=0,cats=new Map();rr.forEach(r=>{let n=delta(r);if(kind(r)==='in')inc+=n;else if(kind(r)==='out'){out-=n;let k=r.v[3]||r.v[2];cats.set(k,(cats.get(k)||0)-n)}});$('income').textContent=detailMoney(inc,c);$('expense').textContent=detailMoney(out,c);$('net').textContent=detailMoney(inc-out,c);$('balance').textContent=detailMoney(all.reduce((s,r)=>s+delta(r),0),c);$('balanceCaption').textContent=all.length.toLocaleString()+' 筆紀錄 · 依所選幣別';let a=[...cats].filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);if(a.length>5)a=[...a.slice(0,5),['其他',a.slice(5).reduce((s,x)=>s+x[1],0)]];let total=a.reduce((s,x)=>s+x[1],0),palette=['#d6b67a','#ac8650','#8e775a','#74767b','#b7a89a','#4a4c53'],start=0,stops=[];a.forEach(([k,n],i)=>{let end=start+n/total*100;stops.push(palette[i]+' '+start+'% '+end+'%');start=end});$('categories').innerHTML='<div class="chart-layout"><div class="donut" style="background:'+(total?'conic-gradient('+stops.join(',')+')':'#303035')+'"><div class="donut-center"><small>支出分類</small><strong>'+esc(detailMoney(total,c))+'</strong></div></div><div class="legend">'+(a.length?a.map(([k,n],i)=>'<div class="row"><span><i class="dot" style="background:'+palette[i]+'"></i>'+esc(k)+'</span><small>'+Math.round(n/total*100)+'%</small></div>').join(''):'<div class="empty">本月尚無支出</div>')+'</div></div>';$('recent').innerHTML=rr.sort(order).slice(0,6).map(r=>entry(r,true)).join('')||'<div class="empty">尚無交易<br><button class="link" onclick="go(\'settings\')">匯入 MOZE 歷史資料 ›</button></div>';$('homeAccounts').innerHTML=accountHtml(accountRows(all).sort((a,b)=>Math.abs(b[2])-Math.abs(a[2])).slice(0,3))}
+function togglePrivacy(){privacy=!privacy;render()}
+const filterIds=['search','raccount','rtype','rcurrency','rproject','rcat','rsub'];
+function filtered(allMonth=false){let q=$('search').value.toLowerCase().trim(),m=$('rmonth').value,keys=['raccount','rtype','rcurrency','rproject','rcat','rsub'],cols=[0,2,1,12,3,4];return rows.filter(r=>{let v=r.v,d=dateKey(v[10]);return (!q||v.join(' ').toLowerCase().includes(q))&&(!m||d.startsWith(m))&&(allMonth||!selectedDay||d===selectedDay)&&keys.every((k,i)=>!$(k).value||$(k).value===v[cols[i]])}).sort(order)}
+function setMode(on){calMode=on;if(on&&!$('rmonth').value)$('rmonth').value=today().slice(0,7);renderRecords()}
+function moveMonth(n){let [y,m]=($('rmonth').value||today().slice(0,7)).split('-').map(Number),d=new Date(y,m-1+n,1);$('rmonth').value=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');selectedDay='';page=0;renderRecords()}
+function currentMonth(){$('rmonth').value=today().slice(0,7);selectedDay='';page=0;renderRecords()}
+function selectDay(d){selectedDay=selectedDay===d?'':d;page=0;renderRecords()}
+function toggleFilters(){let f=$('filters');if(f.open){f.close();return} $('advancedFilters').open=['rproject','rcat','rsub'].some(id=>$(id).value);f.showModal()}function closeFilters(){if($('filters').open)$('filters').close()}
+function resetFilters(){filterIds.forEach(k=>$(k).value='');selectedDay='';page=0;renderRecords()}
+function openRecords(){resetFilters();$('rmonth').value=$('month').value;$('rcurrency').value=$('currency').value;go('records')}
+function openAccount(i){let a=accountLinks[i];if(!a)return;resetFilters();$('raccount').value=a[0];$('rcurrency').value=a[1];$('rmonth').value='';calMode=false;go('records')}
+function renderCalendar(rr){let m=$('rmonth').value;$('calendar').hidden=!calMode||!m;$('calMode').classList.toggle('active',calMode);$('listMode').classList.toggle('active',!calMode);if(!calMode||!m)return;let [y,mo]=m.split('-').map(Number),start=new Date(y,mo-1,1).getDay(),last=new Date(y,mo,0).getDate(),days=new Map();for(let r of rr){let d=dateKey(r.v[10]);if(!days.has(d))days.set(d,new Set());days.get(d).add(kind(r))}let html=['日','一','二','三','四','五','六'].map(x=>'<div class="weekday">'+x+'</div>').join('');for(let i=0;i<start;i++)html+='<button class="day" disabled></button>';for(let i=1;i<=last;i++){let d=m+'-'+String(i).padStart(2,'0'),ks=days.get(d)||new Set();html+='<button class="day '+(d===selectedDay?'selected ':'')+(d===today()?'today':'')+'" onclick="selectDay(\''+d+'\')">'+i+'<span class="dots">'+['in','out','other'].filter(k=>ks.has(k)).map(k=>'<i class="'+k+'"></i>').join('')+'</span></button>'}$('calendar').innerHTML=html}
+function totalsHtml(rr){return sums(rr).map(([c,a])=>'<div class="row summary-line"><span>'+esc(c)+'</span><span class="pos">收 '+esc(privacy?'•••':a.inc.toLocaleString('zh-TW'))+'</span><span class="neg">支 '+esc(privacy?'•••':a.out.toLocaleString('zh-TW'))+'</span></div>').join('')}
+function renderRecords(){let all=filtered(true),rr=filtered();renderCalendar(all);$('monthStats').innerHTML='<div class="divider"></div><small>'+($('rmonth').value?'本月':'全部期間')+'收支 <span class="stats-hint">· 不含轉帳與調整</span></small>'+ (totalsHtml(all)||'<div class="empty">無紀錄</div>');let active=filterIds.filter(k=>$(k).value).length;$('filterInfo').textContent=active?filterIds.map(id=>$(id).value).filter(Boolean).join(' · '):'所有帳戶及類型';$('filterButtonLabel').textContent=active?'篩選 '+active:'篩選';$('filterButton').classList.toggle('filter-active',active>0);$('listHeading').textContent=selectedDay?selectedDay.replace(/-/g,'/'):$('rmonth').value?'整月紀錄':'全部歷史紀錄';$('count').textContent=rr.length.toLocaleString()+' 筆';let groups=new Map();for(let r of rr){let d=dateKey(r.v[10])||'初始金額';if(!groups.has(d))groups.set(d,[]);groups.get(d).push(r)}let a=[...groups],max=Math.max(0,Math.ceil(a.length/14)-1);page=Math.max(0,Math.min(page,max));$('pages').textContent=(page+1)+' / '+(max+1);$('prev').disabled=page===0;$('next').disabled=page===max;$('pagination').hidden=max===0;$('list').innerHTML=a.slice(page*14,page*14+14).map(([d,rs])=>{let label=d==='初始金額'?d:d.slice(5).replace('-','/')+' '+['週日','週一','週二','週三','週四','週五','週六'][new Date(d+'T12:00:00').getDay()];let sumsText=sums(rs).map(([c,s])=>'<div><span class="pos">'+esc((s.inc>=0&&!privacy?'+':'')+detailMoney(s.inc,c))+'</span> <span class="neg">'+esc((s.out>=0&&!privacy?'−':'')+detailMoney(s.out>=0?s.out:-s.out,c))+'</span></div>').join('');return '<div class="dayblock"><div class="dayhead"><div><strong>'+esc(label)+'</strong><small style="display:block">'+rs.length+' 筆</small></div><div class="daytot">'+sumsText+'</div></div>'+rs.map(r=>entry(r)).join('')+'</div>'}).join('')||'<div class="empty">沒有符合的紀錄</div>'}
+let accountCurrencyFilter='';
+const accountCollapsed=new Set();
+
+let accountSorting=false,accountOrder=Object.create(null),accountOrderDraft=null,accountDrag=null;
+const accountOrderStorage='koto-finance-account-order-v1';
+try{let saved=JSON.parse(localStorage.getItem(accountOrderStorage)||'{}');if(saved&&typeof saved==='object'&&!Array.isArray(saved))for(const [c,names] of Object.entries(saved))if(Array.isArray(names)&&names.every(n=>typeof n==='string'))accountOrder[c]=[...new Set(names)]}catch(e){}
+function accountUsageScores(c,ledger=rows,now=new Date()){
+ const scores=new Map(),end=new Date(now.getFullYear(),now.getMonth(),now.getDate()),recent=new Date(end),year=new Date(end);
+ recent.setDate(recent.getDate()-90);year.setDate(year.getDate()-365);
+ for(const r of ledger){const v=r.v;if(v[1]!==c||!['收入','支出','轉入','轉出','退款'].includes(v[2]))continue;const k=dateKey(v[10]);if(!k)continue;const day=new Date(k+'T00:00:00');if(!Number.isFinite(+day)||day>end)continue;let s=scores.get(v[0])||{recent:0,total:0,last:''};s.total++;if(day>=year)s.recent+=day>=recent?3:1;if(k>s.last)s.last=k;scores.set(v[0],s)}return scores
+}
+function sortedAccountItems(items,c){let ordered=(accountSorting?accountOrderDraft:accountOrder)[c]||[],ranks=new Map(ordered.map((n,i)=>[n,i])),scores=accountUsageScores(c),empty={recent:0,total:0,last:''};return items.slice().sort((a,b)=>{let ra=ranks.get(a[0])??Infinity,rb=ranks.get(b[0])??Infinity;if(ra!==rb)return ra-rb;let sa=scores.get(a[0])||empty,sb=scores.get(b[0])||empty;return sb.recent-sa.recent||sb.last.localeCompare(sa.last)||sb.total-sa.total||a[0].localeCompare(b[0])})}
+function toggleAccountSort(){
+ if(!accountSorting){
+  groupOverrideDraft=Object.assign(Object.create(null),groupOverrides);
+  accountOrderDraft=Object.assign(Object.create(null),Object.fromEntries(Object.entries(accountOrder).map(([k,v])=>[k,v.slice()])));
+  for(let c of uniq(accountRows(rows).map(x=>x[1])))accountOrderDraft[c]=sortedAccountItems(accountRows(rows).filter(x=>x[1]===c),c).map(x=>x[0]);
+  if(accountViewMode==='group'){let all=accountRows(rows);for(let g of mozeGroups)accountOrderDraft[groupKey(g)]=groupAccounts(g,all).map(accountPair);previousAccountFilter=accountCurrencyFilter;accountCurrencyFilter='';}accountSorting=true;$('accountSearch').value='';$('accountSearch').disabled=true;
+ }else{
+  try{localStorage.setItem(accountOrderStorage,JSON.stringify(accountOrderDraft));if(accountViewMode==='group')localStorage.setItem(accountGroupStorage,JSON.stringify(groupOverrideDraft))}catch(e){notify('無法儲存帳戶排序，請確認瀏覽器允許本機儲存。');return}
+  accountOrder=accountOrderDraft;accountOrderDraft=null;if(accountViewMode==='group')groupOverrides=groupOverrideDraft;groupOverrideDraft=null;accountSorting=false;$('accountSearch').disabled=false;if(accountViewMode==='group')accountCurrencyFilter=previousAccountFilter;
+ }
+ $('accountSort').textContent=accountSorting?'完成':'排序';$('accountSort').classList.toggle('sorting',accountSorting);$('sortHint').hidden=!accountSorting;renderAccounts()
+}
+function sortRowsHtml(items){return items.map(([name,c,n],i)=>'<div class="sort-row" data-sort-name="'+esc(name)+'" data-sort-cur="'+esc(c)+'"><span class="txicon">'+icon(accountIcon(name))+'</span><span class="txmain"><strong>'+esc(name)+'</strong></span><strong class="account-value '+(n<0?'neg':n===0?'zero':'')+'">'+esc(accountNumber(n))+'</strong><span class="sort-tools"><button type="button" data-sort-step="-1" aria-label="上移" '+(i===0?'disabled':'')+'>↑</button><button type="button" data-sort-step="1" aria-label="下移" '+(i===items.length-1?'disabled':'')+'>↓</button></span><button type="button" class="sort-handle" aria-label="拖曳排序">☰</button></div>').join('')}
+$('accountList').addEventListener('click',e=>{let b=e.target.closest('[data-sort-step]');if(!b||!accountSorting)return;let r=b.closest('.sort-row'),a=accountOrderDraft[r.dataset.sortCur],i=a.indexOf(r.dataset.sortName),j=i+Number(b.dataset.sortStep);if(i<0||j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]];renderAccounts()});
+$('accountList').addEventListener('pointerdown',e=>{let handle=e.target.closest('.sort-handle');if(!handle||!accountSorting||e.button!==0)return;let r=handle.closest('.sort-row');e.preventDefault();accountDrag={row:r,parent:r.parentElement,id:e.pointerId};r.classList.add('dragging');try{handle.setPointerCapture(e.pointerId)}catch(err){}});
+document.addEventListener('pointermove',e=>{let d=accountDrag;if(!d||d.id!==e.pointerId)return;e.preventDefault();let candidates=[...d.parent.querySelectorAll('.sort-row')].filter(r=>r!==d.row);let hit=candidates.find(r=>{let p=r.getBoundingClientRect();return e.clientY<p.top+p.height/2});if(hit){if(d.row.nextElementSibling!==hit)d.parent.insertBefore(d.row,hit)}else if(d.parent.lastElementChild!==d.row)d.parent.appendChild(d.row);if(e.clientY<95)window.scrollBy(0,-18);else if(e.clientY>window.innerHeight-115)window.scrollBy(0,18)},{passive:false});
+function finishAccountDrag(e){let d=accountDrag;if(!d||d.id!==e.pointerId)return;accountDrag=null;d.row.classList.remove('dragging');if(e.type==='pointercancel'){renderAccounts();return}let c=d.row.dataset.sortCur;accountOrderDraft[c]=[...d.parent.querySelectorAll('.sort-row')].map(r=>r.dataset.sortName);renderAccounts()}
+document.addEventListener('pointerup',finishAccountDrag);document.addEventListener('pointercancel',finishAccountDrag);
+
+
+const mozeGroups=['綜合','電子支付','日本銀行','台灣銀行','信用卡','投資','借還','未分類','封存'];
+let accountViewMode='group';try{if(localStorage.getItem('koto-finance-account-view')==='currency')accountViewMode='currency'}catch(e){}
+const groupCollapsed=new Set(['封存']);
+
+const accountGroupStorage='koto-finance-account-group-v1';
+let groupOverrides=Object.create(null),groupOverrideDraft=null;
+try{let obj=JSON.parse(localStorage.getItem(accountGroupStorage)||'{}');for(let [name,g] of Object.entries(obj||{}))if(mozeGroups.includes(g))groupOverrides[name]=g}catch(e){}
+function groupSelectHtml(name,g){return '<select class="account-group-select" data-change-group="'+esc(name)+'" aria-label="帳戶分組">'+mozeGroups.map(x=>'<option value="'+esc(x)+'"'+(x===g?' selected':'')+'>'+esc(x)+'</option>').join('')+'</select>'}
+$('accountList').addEventListener('change',e=>{let el=e.target.closest('[data-change-group]');if(!el||!accountSorting||accountViewMode!=='group'||!mozeGroups.includes(el.value))return;let name=el.dataset.changeGroup,old=mozeGroup(name),target=el.value;if(old===target)return;groupOverrideDraft[name]=target;let all=accountRows(rows);for(let g of [old,target])accountOrderDraft[groupKey(g)]=groupAccounts(g,all).map(accountPair);renderAccounts()});
+
+function mozeGroup(name){
+ let custom=(accountSorting&&groupOverrideDraft?groupOverrideDraft:groupOverrides)[name];if(custom&&mozeGroups.includes(custom))return custom;
+ if(/^(華泰|悠遊卡|Suica|中信不可動|Paypay ポイント|玉山日幣)$/i.test(name))return '封存';
+ if(/^(日幣錢包|獎券|錢包|樂天Pay)$/i.test(name))return '綜合';
+ if(/^(Paypay|RVOLE)$/i.test(name))return '電子支付';
+ if(/^(京都信用|日本郵局|兆豐日幣|樂天銀行)$/i.test(name))return '日本銀行';
+ if(/^(富邦|玉山|台新|中信|兆豐)$/i.test(name))return '台灣銀行';
+ if(/^(EPOS(?:\s|$)|樂天卡(?:\s|$)|メルカリ$|熊本熊)/i.test(name))return '信用卡';
+ if(/^(樂天證券|富邦證券)$/i.test(name))return '投資';
+ return '未分類';
+}
+const groupKey=g=>'group:'+g, accountPair=x=>JSON.stringify([x[0],x[1]]);
+const preferredCurrencies=['JPY','TWD','USD','KRW'];
+function curRank(c){return preferredCurrencies.includes(c)?preferredCurrencies.indexOf(c):99}
+function currencyCmp(a,b){return curRank(a)-curRank(b)||a.localeCompare(b)}
+function groupAccounts(g,items){
+ let list=items.filter(x=>mozeGroup(x[0])===g),custom=(accountSorting?accountOrderDraft:accountOrder)[groupKey(g)]||[],ranks=new Map(custom.map((x,i)=>[x,i]));
+ let baseline=new Map(),byCur=uniq(list.map(x=>x[1])).sort(currencyCmp);for(let c of byCur)sortedAccountItems(list.filter(x=>x[1]===c),c).forEach((x,i)=>baseline.set(accountPair(x),i));
+ return list.sort((a,b)=>{let ra=ranks.get(accountPair(a))??Infinity,rb=ranks.get(accountPair(b))??Infinity;if(ra!==rb)return ra-rb;return (baseline.get(accountPair(a))??0)-(baseline.get(accountPair(b))??0)||currencyCmp(a[1],b[1])||a[0].localeCompare(b[0])})
+}
+function accountMoney(n,c){let symbol={JPY:'¥',TWD:'NT$',USD:'US$',KRW:'₩'}[c]||c+' ';return privacy?'••••••':(n<0?'−':'')+symbol+Math.abs(n).toLocaleString('zh-TW',{maximumFractionDigits:2})}
+function groupRowHtml(items,g){return items.map((x,i)=>{let [name,c,n]=x,idx=accountLinks.push([name,c])-1,content='<span class="txicon">'+icon(g==='信用卡'?'wallet':g==='投資'?'chart':accountIcon(name))+'</span><span class="txmain"><strong>'+esc(name)+'</strong></span><strong class="account-value '+(n<0?'neg':n===0?'zero':'')+'">'+esc(accountMoney(n,c))+'</strong>';
+ if(!accountSorting)return '<button class="account-btn" data-account="'+idx+'">'+content+icon('chevron')+'</button>';
+ return '<div class="sort-row group-sort-row" data-sort-name="'+esc(accountPair(x))+'" data-sort-cur="'+esc(groupKey(g))+'"><div class="group-sort-main">'+content+'</div><div class="group-sort-controls">'+groupSelectHtml(name,g)+'<span class="sort-tools"><button type="button" data-sort-step="-1" aria-label="上移" '+(i===0?'disabled':'')+'>↑</button><button type="button" data-sort-step="1" aria-label="下移" '+(i===items.length-1?'disabled':'')+'>↓</button></span><button type="button" class="sort-handle" aria-label="拖曳排序">☰</button></div></div>'
+}).join('')}
+function setAccountView(v){if(accountSorting)return;accountViewMode=v;try{localStorage.setItem('koto-finance-account-view',v)}catch(e){}renderAccounts()}
+let previousAccountFilter='';
+function groupAccountsRender(a){
+ let q=$('accountSearch').value.trim().toLowerCase();
+ $('accountList').innerHTML=mozeGroups.map(g=>{
+ let full=groupAccounts(g,a).filter(x=>!accountCurrencyFilter||x[1]===accountCurrencyFilter),items=full.filter(x=>!q||x[0].toLowerCase().includes(q));if(!items.length)return '';
+ let totals=new Map();for(let x of full)totals.set(x[1],(totals.get(x[1])||0)+x[2]);
+ let totalHtml=[...totals].sort((a,b)=>currencyCmp(a[0],b[0])).map(([c,n])=>'<span class="group-total '+(n<0?'neg':'')+'">'+esc(accountMoney(n,c))+'</span>').join('');
+ let open=(accountSorting||q||!groupCollapsed.has(g))?' open':'';
+ return '<details class="panel account-group moze-account-group" data-moze-group="'+esc(g)+'"'+open+'><summary><span class="group-meta"><strong>'+esc(g)+'</strong><small>'+items.length+(q?'/'+full.length:'')+'</small></span><span class="moze-group-totals">'+totalHtml+'</span><span class="group-chevron">'+icon('chevron')+'</span></summary><div class="account-list-inner">'+groupRowHtml(items,g)+'</div></details>'
+ }).join('')||'<div class="empty">沒有符合的帳戶</div>';
+ $('accountList').querySelectorAll('details').forEach(el=>el.addEventListener('toggle',()=>{if(!$('accountSearch').value.trim()&&!accountSorting){if(el.open)groupCollapsed.delete(el.dataset.mozeGroup);else groupCollapsed.add(el.dataset.mozeGroup)}}));
+}
+
+function accountIcon(name){return /錢包|現金|wallet/i.test(name)?'wallet':/paypay|suica|icoca|電子|ポイント|mercari|メルカリ/i.test(name)?'wallet':/證券|投資|股票|基金|nisa/i.test(name)?'chart':'bank'}
+function accountNumber(n){return privacy?'••••••':n.toLocaleString('zh-TW',{maximumFractionDigits:2})}
+function compactAccountHtml(items){return items.map(([name,c,n])=>{let idx=accountLinks.push([name,c])-1;return '<button class="account-btn" data-account="'+idx+'"><span class="txicon">'+icon(accountIcon(name))+'</span><span class="txmain"><strong>'+esc(name)+'</strong></span><strong class="account-value '+(n<0?'neg':n===0?'zero':'')+'">'+esc(accountNumber(n))+'</strong>'+icon('chevron')+'</button>'}).join('')}
+function renderAccounts(){
+ accountLinks=[];
+ $('accountViewGroup').classList.toggle('active',accountViewMode==='group');$('accountViewCurrency').classList.toggle('active',accountViewMode==='currency');$('accountViewGroup').disabled=accountSorting;$('accountViewCurrency').disabled=accountSorting;
+ let a=accountRows(rows),curr=uniq(a.map(x=>x[1])); const currencyOrder=['JPY','TWD','USD','KRW']; curr.sort((a,b)=>(currencyOrder.includes(a)?currencyOrder.indexOf(a):99)-(currencyOrder.includes(b)?currencyOrder.indexOf(b):99)||a.localeCompare(b));
+ if(accountCurrencyFilter&&!curr.includes(accountCurrencyFilter))accountCurrencyFilter='';
+ let tabs=['',...curr];
+ $('accountCurrencyTabs').innerHTML=tabs.map((c,i)=>'<button type="button" data-account-currency-index="'+i+'" class="'+(c===accountCurrencyFilter?'active':'')+'" aria-pressed="'+(c===accountCurrencyFilter)+'">'+esc(c||'全部')+'</button>').join('');
+ if(accountViewMode==='group'){groupAccountsRender(a);$('accountCurrencyTabs').querySelectorAll('button').forEach((b,i)=>{b.disabled=accountSorting;b.onclick=()=>{accountCurrencyFilter=tabs[i];renderAccounts()}});return;}
+ let q=$('accountSearch').value.trim().toLowerCase(),visible=curr.filter(c=>!accountCurrencyFilter||c===accountCurrencyFilter);
+ $('accountList').innerHTML=visible.map(c=>{
+  let full=a.filter(x=>x[1]===c),items=sortedAccountItems(full.filter(x=>!q||x[0].toLowerCase().includes(q)),c);
+  if(!items.length)return '';
+  let total=full.reduce((s,x)=>s+x[2],0),open=(accountSorting||!accountCollapsed.has(c)||q)?' open':'';
+  return '<details class="panel account-group" data-group-currency="'+esc(c)+'"'+open+'><summary><span class="group-meta"><strong>'+esc(c)+'</strong><small>'+items.length+(q?'/'+full.length:'')+' 個</small></span><span class="group-total '+(total<0?'neg':'')+'">'+esc(accountNumber(total))+'</span><span class="group-chevron">'+icon('chevron')+'</span></summary><div class="account-list-inner">'+(accountSorting?sortRowsHtml(items):compactAccountHtml(items))+'</div></details>';
+ }).join('')||'<div class="empty">沒有符合的帳戶</div>';
+ $('accountCurrencyTabs').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{accountCurrencyFilter=tabs[i];renderAccounts()});
+ $('accountList').querySelectorAll('details').forEach(el=>el.addEventListener('toggle',()=>{if(!$('accountSearch').value.trim()){if(el.open)accountCollapsed.delete(el.dataset.groupCurrency);else accountCollapsed.add(el.dataset.groupCurrency)}}));
+}
+$('accountSearch').addEventListener('input',renderAccounts);
+$('notice').addEventListener('click',()=>notify(''));
+
+let reportMode='month',reportMonth=today().slice(0,7),reportYear=Number(today().slice(0,4)),reportChartData=[],reportChartSelected=-1,reportScope='all',reportFx=0.21,reportTopMode='out';
+try{let savedFx=Number(localStorage.getItem('koto-report-fx'));if(Number.isFinite(savedFx)&&savedFx>=0.0001&&savedFx<=10)reportFx=savedFx}catch(e){}
+function reportRange(mode,ym,y,offset=0){
+ if(mode==='year'){let yy=y+offset;return {prefix:String(yy)+'-',year:yy,month:0,label:yy+' 全年'}}
+ let [yy,mm]=ym.split('-').map(Number),dt=new Date(yy,mm-1+offset,1);yy=dt.getFullYear();mm=dt.getMonth()+1;return {prefix:yy+'-'+String(mm).padStart(2,'0')+'-',year:yy,month:mm,label:yy+' 年 '+mm+' 月'}
+}
+function reportDelta(r,target=null){
+ const n=delta(r),c=r.v[1];if(!target||c===target)return n;
+ if(c==='JPY'&&target==='TWD')return n*reportFx;
+ if(c==='TWD'&&target==='JPY')return n/reportFx;
+ return NaN;
+}
+function reportCalc(rr,target=null){
+ let inc=0,out=0,incN=0,outN=0,gross=0,offset=0,cats=new Map(),accts=new Map(),big=[],bigIncome=[];
+ for(let r of rr){let k=kind(r);if(k==='other')continue;let n=reportDelta(r,target),v=r.v;if(!Number.isFinite(n))continue;let a=accts.get(v[0])||{inc:0,out:0,count:0};a.count++;
+ if(k==='in'){inc+=n;incN++;a.inc+=n;if(n>0)bigIncome.push({r,amount:n})}else{let e=-n;out+=e;outN++;a.out+=e;let c=v[3]||'未分類';cats.set(c,(cats.get(c)||0)+e);if(e>0){gross+=e;big.push({r,amount:e})}else offset+=-e}
+ accts.set(v[0],a)}
+ return {inc,out,net:inc-out,incN,outN,gross,offset,cats:[...cats].sort((a,b)=>b[1]-a[1]),accts:[...accts],big:big.sort((a,b)=>b.amount-a.amount),bigIncome:bigIncome.sort((a,b)=>b.amount-a.amount),rate:inc>0?(inc-out)/inc*100:null}
+}
+function reportIsBusiness(r){return [r.v[3],r.v[4]].some(x=>String(x||'').includes('代購'))}
+function reportRows(range,c,ledger=rows,scope=reportScope){return ledger.filter(r=>(c==='ALL'||r.v[1]===c)&&dateKey(r.v[10]).startsWith(range.prefix)&&(scope==='all'||(scope==='business'?reportIsBusiness(r):!reportIsBusiness(r))))}
+function reportCurrencyLabel(c){return ({JPY:'日幣 ¥',TWD:'台幣 $',USD:'美元 US$',KRW:'韓元 ₩',ALL:'所有幣別'})[c]||c}
+function reportCurrencyOptions(cs){
+ const list=cs.slice().sort(currencyCmp);
+ options('reportCurrency',['ALL',...list]);
+ options('reportDetailCurrency',['JPY','TWD']);
+ for(let o of $('reportCurrency').options)o.textContent=o.value==='ALL'?'各幣別總覽':['JPY','TWD'].includes(o.value)?'合計 '+reportCurrencyLabel(o.value):reportCurrencyLabel(o.value);
+ for(let o of $('reportDetailCurrency').options)o.textContent=reportCurrencyLabel(o.value);
+ if(!$('reportDetailCurrency').value)$('reportDetailCurrency').value='JPY';
+}
+function reportDetailCur(){let c=$('reportCurrency').value||'ALL';return c==='ALL'?($('reportDetailCurrency').value||'JPY'):c}
+function setReportScope(scope){if(!['all','personal','business'].includes(scope))return;reportScope=scope;reportChartSelected=-1;renderReport()}
+function reportScopeLabel(){return ({all:'全部',personal:'個人',business:'代購'})[reportScope]}
+function reportBins(range,rr,target=null){let count=range.month?new Date(range.year,range.month,0).getDate():12,arr=Array.from({length:count},(_,i)=>({label:range.month?(i+1)+'日':(i+1)+'月',inc:0,out:0,net:0,records:0}));for(let r of rr){let d=dateKey(r.v[10]),i=Number(range.month?d.slice(8,10):d.slice(5,7))-1,k=kind(r),n=reportDelta(r,target);if(!arr[i]||k==='other'||!Number.isFinite(n))continue;if(k==='in')arr[i].inc+=n;else arr[i].out-=n;arr[i].records++;arr[i].net=arr[i].inc-arr[i].out}return arr}
+function reportNum(n,c=reportDetailCur()){return detailMoney(n,c)}
+function reportSigned(n){return privacy?'••••':(n>0?'+':'')+reportNum(n)}
+function reportMetric(label,n,cl,count,c=reportDetailCur()){return '<div class="report-metric"><span>'+label+'</span><strong class="'+cl+'">'+esc(reportNum(n,c))+'</strong>'+(count===undefined?'':'<small>'+count+' 筆</small>')+'</div>'}
+function reportCompare(a,b,label,lower=false){let diff=a-b,cl=diff===0?'':(lower?diff<0:diff>0)?'pos':'neg';return '<span>'+label+' <strong class="'+cl+'">'+esc(reportSigned(diff))+'</strong></span>'}
+function setReportMode(m){if(m!=='month'&&m!=='year')return;if(m==='year')reportYear=Number(reportMonth.slice(0,4));else reportMonth=String(reportYear)+'-'+reportMonth.slice(5,7);reportMode=m;reportChartSelected=-1;renderReport()}
+function moveReport(step){let r=reportRange(reportMode,reportMonth,reportYear,step);if(reportMode==='year')reportYear=r.year;else reportMonth=r.prefix.slice(0,7);reportChartSelected=-1;renderReport()}
+function reportToday(){reportMonth=today().slice(0,7);reportYear=Number(reportMonth.slice(0,4));reportChartSelected=-1;renderReport()}
+function reportControls(){let y=Number(today().slice(0,4)),ys=rows.map(r=>Number(dateKey(r.v[10]).slice(0,4))).filter(v=>v>1900&&v<2100),lo=Math.min(y-5,reportYear,...ys),hi=Math.max(y+1,reportYear,...ys);
+ options('reportYear',Array.from({length:hi-lo+1},(_,i)=>String(hi-i)));$('reportYear').value=String(reportYear);$('reportMonth').value=reportMonth;$('reportMonth').hidden=reportMode==='year';$('reportYear').hidden=reportMode==='month';$('reportMonthMode').classList.toggle('active',reportMode==='month');$('reportYearMode').classList.toggle('active',reportMode==='year');}
+$('reportMonth').addEventListener('change',()=>{if(/^\d{4}-\d{2}$/.test($('reportMonth').value)){reportMonth=$('reportMonth').value;reportYear=Number(reportMonth.slice(0,4));reportChartSelected=-1;renderReport()}});
+$('reportYear').addEventListener('change',()=>{reportYear=Number($('reportYear').value);reportChartSelected=-1;renderReport()});
+$('reportCurrency').addEventListener('change',()=>{let c=$('reportCurrency').value;if(['JPY','TWD'].includes(c))$('reportDetailCurrency').value=c;reportChartSelected=-1;renderReport()});
+$('reportDetailCurrency').addEventListener('change',()=>{if(['JPY','TWD'].includes($('reportCurrency').value))$('reportCurrency').value=$('reportDetailCurrency').value;reportChartSelected=-1;renderReport()});
+$('reportFx').addEventListener('change',()=>{let v=Number($('reportFx').value);if(!Number.isFinite(v)||v<0.0001||v>10){$('reportFx').value=String(reportFx);return}reportFx=v;try{localStorage.setItem('koto-report-fx',String(v))}catch(e){}reportChartSelected=-1;renderReport()});
+function reportConvertedSummaryHtml(s,c,excluded){
+ let note='日幣與台幣均換算為'+reportCurrencyLabel(c)+'；依參考匯率估算。';
+ if(excluded.length)note+=' 其他幣別（'+excluded.map(reportCurrencyLabel).join('、')+'）不納入合計。';
+ return '<div class="report-currency-heading"><span>日台幣換算合計</span><small>'+esc(reportScopeLabel())+' · '+esc(reportCurrencyLabel(c))+'</small></div><div class="report-metrics">'+reportMetric('總收入',s.inc,'pos',s.incN,c)+reportMetric('總支出',s.out,'neg',s.outN,c)+reportMetric('淨收支',s.net,s.net<0?'neg':'gold',undefined,c)+'</div><p class="report-converted-note">'+esc(note)+'</p>';
+}
+function reportMultiSummaryHtml(range,rr){
+ const currencies=uniq(['JPY','TWD',...rr.filter(r=>kind(r)!=='other').map(r=>r.v[1])]).sort(currencyCmp);
+ const cards=currencies.map(c=>{
+  const a=reportCalc(rr.filter(r=>r.v[1]===c));
+  return '<div class="report-currency-card"><div class="report-currency-heading"><span>'+esc(reportCurrencyLabel(c))+'</span><small>'+esc(reportScopeLabel())+'</small></div><div class="report-metrics">'+reportMetric('收入',a.inc,'pos',a.incN,c)+reportMetric('支出',a.out,'neg',a.outN,c)+reportMetric('淨收支',a.net,a.net<0?'neg':'gold',undefined,c)+'</div></div>';
+ }).join('');
+ return '<div class="report-summary-head"><span>'+esc(reportScopeLabel())+' · 各幣別收支</span><small>'+esc(range.label)+'</small></div><div class="report-multi-list">'+cards+'</div><p class="report-multi-note">以上為原幣紀錄。下方以可調整匯率顯示日台幣合計。</p>';
+}
+function reportSummaryHtml(s,p,c,range,combined=false){
+ let compare=reportMode==='month'?'上月':'上年',rate=s.rate===null?'—':privacy?'••••':s.rate.toLocaleString('zh-TW',{maximumFractionDigits:1})+'%';
+ return '<div class="report-summary-head"><span>'+(combined?'日台幣換算淨收支':'本期淨收支')+'</span><small>'+esc(range.label)+'</small></div><div class="report-net '+(s.net<0?'neg':'gold')+'">'+esc(reportNum(s.net))+'</div><div class="report-net-note"><span>較'+compare+'</span><strong class="'+(s.net>=p.net?'pos':'neg')+'">'+esc(reportSigned(s.net-p.net))+'</strong></div><div class="report-metrics">'+reportMetric('收入',s.inc,'pos',s.incN)+reportMetric('支出',s.out,'neg',s.outN)+(reportScope==='business'?'<div class="report-metric"><span>收支筆數</span><strong class="gold">'+(s.incN+s.outN)+'</strong><small>一般收支</small></div>':'<div class="report-metric"><span>儲蓄率</span><strong class="gold">'+esc(rate)+'</strong><small>收入為正時</small></div>')+'</div><div class="report-compare">'+reportCompare(s.inc,p.inc,'收入')+reportCompare(s.out,p.out,'支出',true)+'</div>'
+}
+const reportPalette=['#d6b67a','#84a3ad','#849d75','#b78986','#a39ab8','#8b8377','#6b8c93','#a4a39e'];
+function reportCategoriesHtml(s){
+ let positive=s.cats.filter(x=>x[1]>0),negative=s.cats.filter(x=>x[1]<0),total=positive.reduce((a,x)=>a+x[1],0);
+ if(!positive.length&&!negative.length)return '<div class="empty">本期沒有支出分類</div>';
+ let list=positive.length>5?[...positive.slice(0,5),['其他',positive.slice(5).reduce((a,x)=>a+x[1],0)]]:positive;
+ let start=0,stops=list.map(([k,n],i)=>{let end=start+n/total*100,res=reportPalette[i]+' '+start+'% '+end+'%';start=end;return res});
+ let chart=total?'<div class="report-cat-overview"><div class="report-ring" style="background:conic-gradient('+stops.join(',')+')"><div class="report-ring-center"><small>淨支出</small><strong>'+esc(reportNum(s.out))+'</strong></div></div><div class="report-cat-key">'+list.slice(0,3).map(([k,n],i)=>'<div><i style="background:'+reportPalette[i]+'"></i><span>'+esc(k)+'</span><b>'+Math.round(n/total*100)+'%</b></div>').join('')+'</div></div>':'';
+ let bars=list.map(([k,n],i)=>'<div class="report-cat-row"><div class="row"><span>'+esc(k)+'</span><strong>'+esc(reportNum(n))+' <small>'+Math.round(n/total*100)+'%</small></strong></div><div class="report-bar"><i style="width:'+n/total*100+'%;background:'+reportPalette[i]+'"></i></div></div>').join('');
+ let other=negative.length?'<p class="note">另有淨退款類別 '+esc(reportNum(-negative.reduce((a,x)=>a+x[1],0)))+'，已自總支出扣除。比例以正淨支出類別為分母。</p>':'';
+ let more=positive.length>5?'<details class="report-more"><summary>查看全部 '+positive.length+' 個支出類別</summary>'+positive.map(([k,n])=>'<div class="row report-data-row"><span>'+esc(k)+'</span><strong>'+esc(reportNum(n))+'</strong></div>').join('')+'</details>':'';
+ return chart+bars+other+more
+}
+function reportAxis(n){if(privacy)return '—';let a=Math.abs(n),c=reportDetailCur(),s=(n<0?'−':'')+({JPY:'¥',TWD:'$',USD:'US$',KRW:'₩'}[c]||c+' ');return s+(a>=1000000?(a/1000000).toLocaleString('en',{maximumFractionDigits:1})+'m':a>=1000?(a/1000).toLocaleString('en',{maximumFractionDigits:1})+'k':a.toLocaleString('en',{maximumFractionDigits:1}))}
+function reportChartHtml(bins){
+ if(!bins.some(x=>x.records))return '<div class="empty">本期沒有收支趨勢</div>';
+ let width=350,height=162,L=39,R=10,T=9,B=22,w=width-L-R,h=height-T-B;
+ let rawMax=Math.max(0,...bins.flatMap(x=>[x.inc,x.out,x.net])),rawMin=Math.min(0,...bins.flatMap(x=>[x.inc,x.out,x.net]));
+ let hi=rawMax===rawMin?rawMax+1:rawMax,lo=rawMin,scale=v=>T+(hi-v)/(hi-lo)*h,zero=scale(0),step=w/bins.length,bw=Math.min(9,step*.32),cx=i=>L+step*(i+.5);
+ let svg='<svg class="report-trend-svg" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="收入支出長條圖與淨收支折線">';
+ for(let j=0;j<=3;j++){let v=hi-(hi-lo)*j/3,y=scale(v);svg+='<line x1="'+L+'" y1="'+y+'" x2="'+(width-R)+'" y2="'+y+'" stroke="#ffffff13"/><text x="'+(L-4)+'" y="'+(y+3)+'" text-anchor="end" fill="#aaa9a4" font-size="9">'+esc(reportAxis(v))+'</text>'}
+ if(lo<0&&hi>0)svg+='<line x1="'+L+'" x2="'+(width-R)+'" y1="'+zero+'" y2="'+zero+'" stroke="#ffffff45" stroke-dasharray="3 3"/>';
+ for(let i=0;i<bins.length;i++){let x=bins[i];for(let [v,shift,col] of [[x.inc,-bw,'#79c6a0'],[x.out,0,'#e09389']]){let yy=scale(v);svg+='<rect x="'+(cx(i)+shift)+'" y="'+Math.min(yy,zero)+'" width="'+Math.max(1,bw-1)+'" height="'+Math.abs(yy-zero)+'" rx="1" fill="'+col+'" opacity=".82"/>'}
+ if(bins.length<=12||i===0||i%5===4||i===bins.length-1)svg+='<text x="'+cx(i)+'" y="'+(height-4)+'" text-anchor="middle" fill="#aaa9a4" font-size="9">'+(i+1)+'</text>';
+ }
+ svg+='<polyline points="'+bins.map((x,i)=>cx(i)+','+scale(x.net)).join(' ')+'" fill="none" stroke="#d6b67a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>';
+ if(reportChartSelected>=0&&bins[reportChartSelected]){let i=reportChartSelected;svg+='<line x1="'+cx(i)+'" x2="'+cx(i)+'" y1="'+T+'" y2="'+(height-B)+'" stroke="#d6b67a" stroke-dasharray="3 3"/><circle cx="'+cx(i)+'" cy="'+scale(bins[i].net)+'" r="3" fill="#d6b67a"/>'}
+ svg+='</svg>';
+ let legend='<div class="report-chart-legend"><span class="pos">● 收入</span><span class="neg">● 支出</span><span class="gold">━ 淨收支</span></div>';
+ let sel=reportChartSelected>=0&&bins[reportChartSelected]?bins[reportChartSelected]:null;
+ let focus=sel?'<div class="report-chart-focus"><strong>'+esc(sel.label)+'</strong><span class="pos">收 '+esc(reportNum(sel.inc))+'</span><span class="neg">支 '+esc(reportNum(sel.out))+'</span><span class="gold">淨 '+esc(reportNum(sel.net))+'</span></div>':'<small class="report-chart-help">點選圖表查看該期數字</small>';
+ let table='<details class="report-more"><summary>查看期間明細</summary><div class="report-trend-table"><div class="report-trend-head"><span>期間</span><span>收入</span><span>支出</span><span>淨收支</span></div>'+bins.map(x=>'<div><span>'+esc(x.label)+'</span><span>'+esc(reportNum(x.inc))+'</span><span>'+esc(reportNum(x.out))+'</span><span class="'+(x.net<0?'neg':'gold')+'">'+esc(reportNum(x.net))+'</span></div>').join('')+'</div></details>';
+ return legend+svg+focus+table
+}
+function reportAccountHtml(s){
+ let topOut=s.accts.filter(x=>x[1].out>0).sort((a,b)=>b[1].out-a[1].out).slice(0,3),topIn=s.accts.filter(x=>x[1].inc>0).sort((a,b)=>b[1].inc-a[1].inc).slice(0,3);
+ if(!topOut.length&&!topIn.length)return '<div class="empty">本期沒有帳戶收支</div>';
+ const list=(a,label,key,cls)=>'<div class="report-account-block"><small>'+label+'</small>'+(a.length?a.map(([name,v],i)=>'<div class="row report-data-row"><span><small class="report-rank">'+(i+1)+'</small>'+esc(name)+'</span><strong class="'+cls+'">'+esc(reportNum(v[key]))+'</strong></div>').join(''):'<p class="note">無</p>')+'</div>';
+ return list(topOut,'支出最多','out','neg')+list(topIn,'收入最多','inc','pos')
+}
+function setReportTopMode(mode){if(!['out','in'].includes(mode))return;reportTopMode=mode;renderReport()}
+function renderReportTop(s,c,combined){
+ let isIncome=reportTopMode==='in',entries=isIncome?s.bigIncome:s.big;
+ for(let [id,active] of [['reportTopOut',!isIncome],['reportTopIn',isIncome]]){$(id).classList.toggle('active',active);$(id).setAttribute('aria-pressed',String(active))}
+ $('reportTop').setAttribute('aria-label',(isIncome?'最大收入':'最大支出')+'前五筆');
+ $('reportTop').innerHTML=entries.slice(0,5).map(({r,amount},i)=>{let v=r.v;return '<button class="tx" data-tx="'+esc(r.id)+'"><span class="report-top-rank">'+(i+1)+'</span><span class="txmain"><strong>'+esc(titleOf(v))+'</strong><small>'+esc((v[10]||'')+' · '+v[0]+' · '+v[3]+(v[4]?'/'+v[4]:'')+(combined&&v[1]!==c?' · 原 '+detailMoney(isIncome?delta(r):-delta(r),v[1]):''))+'</small></span><span class="txamt '+(isIncome?'pos':'neg')+'">'+esc(reportNum(amount))+'</span>'+icon('chevron')+'</button>'}).join('')||'<div class="empty">本期沒有'+(isIncome?'收入':'支出')+'</div>';
+}
+function renderReport(){
+ reportControls();let selected=$('reportCurrency').value||'ALL',multi=selected==='ALL',c=reportDetailCur(),combined=['JPY','TWD'].includes(c),range=reportRange(reportMode,reportMonth,reportYear),prevRange=reportRange(reportMode,reportMonth,reportYear,-1),periodAll=reportRows(range,'ALL'),rr=combined?periodAll.filter(r=>['JPY','TWD'].includes(r.v[1])):reportRows(range,c),prev=combined?reportRows(prevRange,'ALL').filter(r=>['JPY','TWD'].includes(r.v[1])):reportRows(prevRange,c),target=combined?c:null,s=reportCalc(rr,target),p=reportCalc(prev,target),all=multi?periodAll:rr,excluded=uniq(periodAll.filter(r=>kind(r)!=='other'&&!['JPY','TWD'].includes(r.v[1])).map(r=>r.v[1]));
+ for(let [scope,id] of [['all','reportScopeAll'],['personal','reportScopePersonal'],['business','reportScopeBusiness']]){$(id).classList.toggle('active',reportScope===scope);$(id).setAttribute('aria-pressed',String(reportScope===scope))}
+ $('reportSummary').innerHTML=multi?reportMultiSummaryHtml(range,all):reportSummaryHtml(s,p,c,range,combined);
+ $('reportDetailSwitch').hidden=!combined;
+ if(combined){$('reportDetailCurrency').value=c;$('reportFx').value=String(reportFx)}
+ $('reportConvertedSummary').hidden=!combined;
+ $('reportConvertedSummary').innerHTML=combined?reportConvertedSummaryHtml(s,c,excluded):'';
+ let note=$('reportScopeNote');note.hidden=reportScope==='all';note.textContent=reportScope==='personal'?'個人：不含已標記為代購的收入及支出；尚未分類的紀錄仍可能包含代購。':'代購：顯示已標記代購的實際入帳及支出，淨收支不等於訂單利潤。';
+ $('reportEmpty').hidden=all.some(r=>kind(r)!=='other');
+ $('reportCategories').innerHTML=reportCategoriesHtml(s);
+ $('reportTrendCaption').textContent=(reportMode==='month'?'每日':'每月')+(combined?' · 換算合計':'');
+ reportChartData=reportBins(range,rr,target);$('reportTrend').innerHTML=reportChartHtml(reportChartData);
+ let svg=$('reportTrend').querySelector('.report-trend-svg');if(svg)svg.addEventListener('click',e=>{let r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*350;reportChartSelected=Math.max(0,Math.min(reportChartData.length-1,Math.floor((x-39)/(350-39-10)*reportChartData.length)));renderReport()});
+ renderReportTop(s,c,combined);
+ $('reportAccounts').innerHTML=reportAccountHtml(s)
+}
+
+function render(){if(tab==='home')renderHome();if(tab==='records')renderRecords();if(tab==='accounts')renderAccounts();if(tab==='reports')renderReport()}
+function go(t){tab=t;for(let id of ['home','records','accounts','reports','settings'])$(id).hidden=id!==t;document.querySelectorAll('nav [data-tab]').forEach(e=>e.classList.toggle('active',e.dataset.tab===t));render();window.scrollTo(0,0)}
+filterIds.forEach(id=>$(id).addEventListener('input',()=>{page=0;renderRecords()}));$('month').value=today().slice(0,7);$('rmonth').value=today().slice(0,7);$('month').onchange=renderHome;$('currency').onchange=renderHome;$('rmonth').onchange=()=>{selectedDay='';page=0;renderRecords()};
+document.addEventListener('click',e=>{let t=e.target.closest('[data-tx]');if(t)showDetail(t.dataset.tx);let a=e.target.closest('[data-account]');if(a)openAccount(Number(a.dataset.account))});
+function showDetail(id){let r=rows.find(x=>x.id===id);if(!r)return;let v=r.v,n=delta(r);$('detailBody').innerHTML='<div style="padding:24px 0;text-align:center"><div class="eyebrow">'+esc(v[2])+'</div><div class="money '+(n<0?'neg':'pos')+'" style="font-size:34px">'+esc(show(n,v[1]))+'</div><strong>'+esc(titleOf(v))+'</strong><p class="note">'+esc(v[10]+' '+v[11])+'</p></div><div class="detailgrid">'+[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].map(i=>'<span>'+H[i]+'</span><div>'+esc((privacy&&[5,6,7].includes(i))?'••••':v[i]||'—')+'</div>').join('')+'</div>';$('detailEdit').hidden=!['支出','收入','退款'].includes(v[2]);$('detailEdit').onclick=()=>{detail.close();editEntry(id)};detail.showModal()}
+function closeDetail(){detail.close()}
+function parseCSV(s){s=s.replace(/^\uFEFF/,'');let out=[],r=[],v='',quoted=false;for(let i=0;i<s.length;i++){let c=s[i];if(quoted){if(c==='"'){if(s[i+1]==='"'){v+='"';i++}else quoted=false}else v+=c}else if(c==='"'&&v===''){quoted=true}else if(c===','){r.push(v);v=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&s[i+1]==='\n')i++;r.push(v);out.push(r);r=[];v=''}else v+=c}if(quoted)throw Error('CSV 引號不完整');if(v!==''||r.length){r.push(v);out.push(r)}return out.filter(r=>r.some(x=>x!==''))}
+function validate(v){return Array.isArray(v)&&v.length===16&&v.every(x=>typeof x==='string')&&v[0]&&types.includes(v[2])&&v[5].trim()!==''&&[5,6,7].every(i=>Number.isFinite(num(v[i])))&&(v[10]?!!dateKey(v[10]):v[2]==='初始金額')}
+function fingerprint(v){let a=v.slice();a[10]=dateKey(a[10]);for(let i of [5,6,7])a[i]=String(i===6||i===7?Math.abs(num(a[i])):num(a[i]));if(a[10])a[11]=a[11]||'09:00';return JSON.stringify(a)}
+$('file').onchange=async()=>{preview=null;$('importBtn').disabled=true;try{let f=$('file').files[0];if(!f)return;let csv=parseCSV(await f.text()),head=csv.shift();if(!head||head.length!==16||head.some((x,i)=>x.trim().replace(/[＊*]/g,'')!==H[i]))throw Error('欄位名稱或順序不符合 MOZE 16 欄格式');let invalid=csv.map((v,i)=>validate(v)?null:i+2).filter(x=>x!==null);if(invalid.length)throw Error('有 '+invalid.length+' 筆格式不符，列號：'+invalid.slice(0,12).join(', ')+'。未匯入任何資料。');let counts=new Map();rows.forEach(r=>{let k=fingerprint(r.v);counts.set(k,(counts.get(k)||0)+1)});let add=[],skip=0;for(let v of csv){let k=fingerprint(v),n=counts.get(k)||0;if(n>0){counts.set(k,n-1);skip++}else add.push({id:uid(),v,source:'import',exported:true})}preview={add,skip,base:rows};$('importStatus').textContent='檔案 '+csv.length.toLocaleString()+' 筆\n預計新增 '+add.length.toLocaleString()+' 筆；已存在 '+skip.toLocaleString()+' 筆。\n原檔中相同欄位的多筆交易保留其出現次數。';$('importBtn').disabled=!add.length}catch(e){$('importStatus').textContent=e.message}};
+$('importBtn').onclick=async()=>{if(!preview||preview.base!==rows)return notify('資料已變更，請重新選擇檔案。');try{let n=preview.add.length;await commit([...rows,...preview.add]);preview=null;$('importBtn').disabled=true;$('file').value='';$('importStatus').textContent='成功儲存 '+n.toLocaleString()+' 筆。請核對帳戶餘額。';notify('匯入完成。')}catch(e){notify('匯入失敗：'+e.message)}};
+function download(name,text,mime){let u=URL.createObjectURL(new Blob([text],{type:mime})),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),3000)}
+function exportCSV(rr,name){let head=name==='MOZE.csv'?H.map((h,i)=>[2,3,4,5,10].includes(i)?h+'＊':h):H;let lines=[head,...rr.map(r=>r.v)].map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(','));download(name,'\uFEFF'+lines.join('\r\n'),'text/csv;charset=utf-8')}
+function backup(){download('KOTO_Finance_backup.json',JSON.stringify({version:1,rows}),'application/json')}
+$('restore').onchange=async()=>{try{let f=$('restore').files[0];if(!f)return;let b=JSON.parse(await f.text());if(b.version!==1||!Array.isArray(b.rows)||b.rows.some(r=>!validate(r.v)||typeof r.id!=='string'||!/^[a-z0-9-]+$/i.test(r.id))||new Set(b.rows.map(r=>r.id)).size!==b.rows.length)throw Error('備份格式無效');if(confirm('以 '+b.rows.length+' 筆備份取代目前 '+rows.length+' 筆？')){await commit(b.rows);notify('備份已還原。')}}catch(e){notify('還原失敗：'+e.message)}finally{$('restore').value=''}};
+function pending(){return rows.filter(r=>r.source==='manual'&&!r.exported&&supported.includes(r.v[2]))}
+function exportNew(){let rr=pending();if(!rr.length)return notify('目前沒有待匯出的新增交易。');exportCSV(rr.map(r=>({...r,v:r.v.map((x,i)=>[6,7].includes(i)&&x?String(Math.abs(num(x))):x)})),'MOZE.csv')}
+async function markExported(){let ids=new Set(pending().map(r=>r.id));if(ids.size&&confirm('確認 '+ids.size+' 筆新增紀錄都已成功匯入 MOZE？'))try{await commit(rows.map(r=>ids.has(r.id)?{...r,exported:true}:r));notify('已標記。')}catch(e){notify(e.message)}}
+
+const newChoice='__KOTO_NEW_OPTION__';
+const editorSelects=['cc','acc','dest','destCur','cat','sub','project','merchant','person'];
+const editorCustom=Object.create(null);
+const editorLabels={cc:'幣別',acc:'帳戶',dest:'轉入帳戶',destCur:'轉入幣別',cat:'主類別',sub:'子類別',project:'專案',merchant:'商家',person:'對象'};
+function editorPick(id,values,current='',allowNew=true,emptyLabel='請選擇'){
+ let el=$(id),list=uniq([...values,...(editorCustom[id]||[]),current]).filter(x=>x!==newChoice);
+ if(id==='cc'||id==='destCur')list.sort(currencyCmp);
+ el.innerHTML='<option value="">'+esc(emptyLabel)+'</option>'+list.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join('')+(allowNew?'<option value="'+newChoice+'">＋ 新增'+editorLabels[id]+'</option>':'');
+ el.value=list.includes(current)?current:'';
+ el.dataset.previous=el.value;
+}
+function editorValues(i){return uniq(rows.map(r=>r.v[i]))}
+function editorAccounts(cur){return uniq(rows.filter(r=>!cur||r.v[1]===cur).map(r=>r.v[0]))}
+function editorCategories(t){let ts=t==='轉帳'?['轉出','轉入']:t==='退款'?['支出','退款']:[t];return uniq(rows.filter(r=>ts.includes(r.v[2])).map(r=>r.v[3]))}
+function editorSubcategories(cat,t){let ts=t==='轉帳'?['轉出','轉入']:t==='退款'?['支出','退款']:[t];return uniq(rows.filter(r=>r.v[3]===cat&&ts.includes(r.v[2])).map(r=>r.v[4]))}
+function editorDefaults(v=null){
+ for(let id of editorSelects)editorCustom[id]=[];
+ const cur=v?v[1]:(tab==='records'&&$('rcurrency').value)||$('currency').value||'JPY',acc=v?v[0]:(tab==='records'&&$('raccount').value)||'';
+ let currencies=uniq(['JPY','TWD','USD','KRW',...editorValues(1)]);
+ editorPick('cc',currencies,cur);
+ editorPick('acc',editorAccounts(cur),acc);
+ editorPick('destCur',currencies,cur);
+ editorPick('dest',editorAccounts(cur),'');
+ let t=$('type').value,cat=v?v[3]:'',sub=v?v[4]:'';
+ editorPick('cat',editorCategories(t),cat);
+ editorPick('sub',editorSubcategories(cat,t),sub);
+ editorPick('project',editorValues(12),v?v[12]:'',true,'不指定');
+ editorPick('merchant',editorValues(9),v?v[9]:'',true,'不指定');
+ editorPick('person',editorValues(15),v?v[15]:'',true,'不指定');
+}
+function editorChange(id){
+ let el=$(id),val=el.value,old=el.dataset.previous||'';
+ if(val===newChoice){
+  let name=prompt('新增'+editorLabels[id]+'：','');
+  if(name===null||!(name=name.trim())||name===newChoice){el.value=old;return}
+  if(id==='cc'||id==='destCur'){name=name.toUpperCase();if(!/^[A-Z]{3}$/.test(name)){alert('請輸入三位英文幣別代碼');el.value=old;return}}
+  let limit=id==='merchant'?30:100;if(name.length>limit){alert('名稱過長');el.value=old;return}
+  if(!editorCustom[id].includes(name))editorCustom[id].push(name);
+  let op=[...el.options].find(o=>o.value===name);if(!op){op=document.createElement('option');op.value=name;op.textContent=name;el.insertBefore(op,el.options[el.options.length-1])}
+  el.value=name;
+ }
+ el.dataset.previous=el.value;
+ if(id==='cc'){let cur=el.value,prev=$('acc').value,items=editorAccounts(cur);editorCustom.acc=[];editorPick('acc',items,items.includes(prev)?prev:'')}
+ if(id==='destCur'){let cur=el.value,prev=$('dest').value,items=editorAccounts(cur);editorCustom.dest=[];editorPick('dest',items,items.includes(prev)?prev:'')}
+ if(id==='cat'){editorCustom.sub=[];let items=editorSubcategories(el.value,$('type').value),prev=$('sub').value;editorPick('sub',items,items.includes(prev)?prev:'')}
+}
+for(let id of editorSelects)$(id).addEventListener('change',()=>editorChange(id));
+function editorTypeChange(){
+ let t=$('type').value,yes=t==='轉帳';$('transferFields').hidden=!yes;for(let id of ['dest','destCur','destAmt'])$(id).required=yes;
+ if(yes){editorPick('cat',editorCategories(t),'轉帳');editorPick('sub',editorSubcategories('轉帳',t),'轉帳')}
+ else{let cats=editorCategories(t),prev=$('cat').value,cat=cats.includes(prev)?prev:'';editorCustom.cat=[];editorCustom.sub=[];editorPick('cat',cats,cat);let subs=editorSubcategories(cat,t),sub=$('sub').value;editorPick('sub',subs,subs.includes(sub)?sub:'')}
+}
+
+function toggleTransfer(){let yes=$('type').value==='轉帳';$('transferFields').hidden=!yes;for(let id of ['dest','destCur','destAmt'])$(id).required=yes;if(yes){editorPick('cat',editorCategories('轉帳'),'轉帳');editorPick('sub',editorSubcategories('轉帳','轉帳'),'轉帳')}}
+$('type').onchange=editorTypeChange;
+function newEntry(t='支出',d=''){if(!ready)return notify('資料庫未就緒');editing=null;$('form').reset();options('type',['支出','收入','轉帳','應收款項','應付款項','退款','餘額調整']);$('type').value=t;editorDefaults();$('date').value=d||today();$('time').value='09:00';$('editTitle').textContent='新增記帳';$('deleteBtn').hidden=true;toggleTransfer();editor.showModal()}
+function editEntry(id){let r=rows.find(x=>x.id===id);if(!r||!['支出','收入','退款'].includes(r.v[2]))return;editing=r;let v=r.v;options('type',['支出','收入','退款']);$('type').value=v[2];editorDefaults(v);for(let [k,i] of Object.entries({name:8,time:11,memo:13,tags:14}))$(k).value=v[i];$('amt').value=Math.abs(num(v[5]));$('fee').value=Math.abs(num(v[6]));$('discount').value=Math.abs(num(v[7]));$('date').value=dateKey(v[10]);$('editTitle').textContent='編輯交易';$('deleteBtn').hidden=false;toggleTransfer();editor.showModal()}
+$('deleteBtn').onclick=async()=>{if(editing&&confirm('刪除這筆交易？'))try{await commit(rows.filter(r=>r.id!==editing.id));editor.close();notify('已刪除。')}catch(e){notify(e.message)}};
+$('form').onsubmit=async e=>{e.preventDefault();let t=$('type').value,a=$('amt').value;if(!$('acc').value.trim()||!$('cc').value.trim())return;let sign=['支出','轉帳','轉出','應收款項'].includes(t)?-1:1;if(editing&&editing.v[2]===t&&num(editing.v[5])<0)sign=-1;let v=[$('acc').value.trim(),$('cc').value.trim().toUpperCase(),t==='轉帳'?'轉出':t,$('cat').value.trim(),$('sub').value.trim(),String(sign*num(a)),$('fee').value==='0'?'':$('fee').value,$('discount').value==='0'?'':$('discount').value,$('name').value,$('merchant').value,$('date').value.replace(/-/g,'/'),$('time').value||'09:00',$('project').value,$('memo').value,$('tags').value,$('person').value];if(!v[3]||!v[4])return alert('請填寫主類別和子類別');if(['應收款項','應付款項','餘額調整','退款'].includes(t)&&!editing&&!confirm('此類交易的金額方向可能需要核對。此筆將以 '+v[5]+' 儲存，確定？'))return;if(!validate(v))return alert('資料格式不正確');let next=rows.slice();if(editing){let i=next.findIndex(r=>r.id===editing.id);next[i]={...editing,v}}else{next.push({id:uid(),v,source:'manual',exported:false});if(t==='轉帳'){if($('acc').value.trim()===$('dest').value.trim()&&v[1]===$('destCur').value.toUpperCase())return alert('轉入與轉出帳戶幣別不可完全相同');let b=v.slice();b[0]=$('dest').value.trim();b[1]=$('destCur').value.toUpperCase();b[2]='轉入';b[5]=String(num($('destAmt').value));b[6]='';b[7]='';if(!validate(b)||num(b[5])<=0)return alert('轉入資料格式不正確');next.push({id:uid(),v:b,source:'manual',exported:false})}}try{await commit(next);editor.close();notify('已儲存。');if(tab!=='records'){resetFilters();$('rmonth').value=dateKey(v[10]).slice(0,7);selectedDay=dateKey(v[10]);go('records')}else renderRecords()}catch(e){notify('儲存失敗：'+e.message)}};
+(async()=>{try{db=await openDB();rows=await load();ready=true;refresh();$('currency').value='JPY';go('home');if(!rows.length)notify('首次使用：請登入雲端同步，或在資料管理匯入原有備份。')}catch(e){notify('無法開啟本機資料庫：'+e.message+'。請使用一般 Safari 或 Chrome。')}})();</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script><script src="/koto-cloud.js"></script></body></html>
